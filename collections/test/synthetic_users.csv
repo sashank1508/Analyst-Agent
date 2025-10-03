@@ -1,0 +1,1001 @@
+user_id,name,signup_date,purchase_amount,country
+333d259e-6cc8-40d2-90e5-2586301d9254,Ebony Wilson,2024-08-31,235.4,Malawi
+9150b245-410b-43e8-810d-1e05ae95392e,Leslie Garcia,2020-11-28,401.29,Lithuania
+05ab1fd1-d70c-4c3c-bea9-6ea902f7e996,Calvin Morgan,2022-09-19,347.94,Paraguay
+520a08fd-fb58-4d7e-aa22-692371224880,Kyle Turner,2022-05-01,24.34,Bosnia and Herzegovina
+e31faa8f-a808-4aed-8a65-4bd85d418a7b,Emily Myers,2022-04-17,351.4,Nepal
+9a30e9ec-5932-4d5d-9471-c013ef6f2804,Anthony Phillips,2021-05-11,436.46,Bouvet Island (Bouvetoya)
+28630d65-c97e-44cb-a319-d30b7cbf8a1f,Roger Aguilar,2025-07-16,87.81,Tokelau
+0acec630-4671-4335-ab67-467167820941,Christine Benson,2021-04-13,72.77,Iraq
+39459ee0-9613-4051-86cf-de541a784aed,Tyler Wolfe,2023-06-16,233.09,Lao People's Democratic Republic
+87b5ad20-8996-4a95-b54e-0cff3c3f6070,Manuel Andrews,2022-06-16,169.82,Switzerland
+57127f99-279d-48da-b362-1350bb4bad02,Richard Warner,2020-11-17,208.54,El Salvador
+f3e45a3f-9d44-4f54-ab62-19353af9a789,Crystal Rivera,2024-04-11,87.45,Italy
+94bd0fa1-e518-4398-b83c-f5b238bce2bb,Terry Holland,2022-04-03,483.06,Liberia
+5c633ab3-6421-4f75-aaf3-a7d78199b9ca,Sara Johnson,2021-02-26,338.67,Marshall Islands
+f67cb744-b473-4f31-b0ad-540b6a9ad2e9,Christopher Dunlap,2021-12-20,255.08,Netherlands Antilles
+dd68b1e5-9065-4f11-a67e-6205882d237f,Erik Phillips,2025-08-20,220.68,Micronesia
+bddbae36-c2e9-4bb6-bd49-1af5bc5797b6,Derek Garcia,2020-10-24,356.31,Brazil
+12794bd7-e9ee-4482-8417-dc6db9c260f2,Daniel Nunez,2021-05-11,25.41,Mauritius
+7f3a444d-d705-46d2-a399-213ab2f68258,Kevin Gibson,2023-06-29,49.79,New Zealand
+04e76915-4400-4c3f-8bb3-4a3805b9a5b4,Nicole Sharp,2021-03-16,267.75,Tanzania
+0f496fb5-23c3-43cf-ab57-9b4f06157dcb,Juan Mcdonald,2022-01-07,342.98,Latvia
+88e88488-b8de-4213-a102-17cd0383687a,Tiffany Elliott,2024-10-30,449.25,Guinea
+34589653-b9f7-434d-a5e1-b449dd2f11ab,Nicholas Bailey,2021-10-17,463.7,Malta
+4ca3232a-9768-49b3-8cfd-906bb1f2d560,Patricia Williams,2022-03-22,72.32,Angola
+aee36450-7fa5-4f54-bacd-523821ed6739,Brooke Hernandez,2025-07-13,489.17,Nicaragua
+86f02f20-3a4f-41e8-aa67-59daa3af304c,Richard Stark,2022-03-30,127.09,Vietnam
+f33ba9aa-5bea-4f66-9121-f8d2450357f6,Sherry Cooke,2024-07-04,14.87,Korea
+f442d21e-087d-4578-acf9-f657c408d691,Juan Quinn,2021-09-25,37.78,United States of America
+12449a69-5f14-4cbc-8006-735692fe3167,Kerri Friedman,2022-01-05,411.48,Swaziland
+f9ec3288-c235-4d83-b530-320912e95986,Ryan Jones,2025-02-24,215.01,Iceland
+f1c9ec7f-fd64-45bc-93c8-71bae1008cfb,Erica Shaw,2024-04-12,160.7,Argentina
+8e60ac9c-76c5-484d-9b42-0aa3d9216ac5,Lori Patel MD,2025-06-05,65.44,Antigua and Barbuda
+e8c21bf0-e512-4e9b-a597-0e876c7277b3,Andre Russo,2020-09-10,226.43,Myanmar
+6512cc7d-38a7-404a-8544-65dccadbb1f5,Anna Burnett,2021-09-26,185.84,Madagascar
+deb87f41-e875-4fe0-a96b-647db17f879e,Rebekah Ho,2024-01-06,123.77,Comoros
+9806a1e6-5554-4f39-90f0-e681341a4ca4,Patty Luna,2023-04-23,274.88,Jersey
+0e1faabf-d9b3-41cf-9c8f-54a360de5b11,James Myers,2022-02-10,338.19,Guinea-Bissau
+b82b6e37-0272-4662-9d07-36eff84ff742,Krista Smith,2023-03-12,67.47,Israel
+40ee7cb8-e9c2-44a4-976b-8e7ff9416362,Rachel Adams,2020-10-03,497.42,Tunisia
+0fe4fa47-9e9e-4852-9fee-1d12b19abf45,Tyler Palmer,2023-06-13,255.25,Estonia
+0426aca7-131c-4417-9e0d-3427e6baecfb,Joel Ross,2021-02-19,446.52,Guadeloupe
+3a624ed4-24cc-4ba3-b6ab-55e196ef8834,Tamara Holmes,2020-03-06,195.06,Iran
+f273c062-c0e1-4855-9e5c-6364c9d88773,Mackenzie Peck,2020-02-07,442.83,Dominican Republic
+6355635e-ee95-451c-a38c-93c6bec0cf29,Michelle Francis,2024-03-01,490.16,Trinidad and Tobago
+e0b20a53-19cd-4959-bc07-cee4aa3d5fd4,Karen Oneal,2020-11-22,473.63,Oman
+40d42d65-762c-4706-8ea8-b0a748a633d8,Cody Howard,2020-04-03,406.04,Mongolia
+cfc73ed2-6d10-454b-9bdf-ebd17a3dcccb,Melissa Brown,2023-08-02,493.77,Seychelles
+18eb0b0c-172b-41f3-926a-b788a9e3b0fa,Mark Harmon,2025-04-16,229.66,Lesotho
+2b6003df-3fe0-49ee-9ecd-0972a779a61a,Linda Brown,2020-01-27,417.87,Tonga
+639fec62-21d2-429d-b463-c88d52b11d39,Leslie Irwin,2023-11-26,350.41,Turkmenistan
+13f120ba-818c-47c1-a03a-23917f140022,Ryan Martinez,2024-03-02,196.97,Liechtenstein
+c9877142-a123-4eed-bbf3-ae0b6bb584d0,Michael Cisneros,2023-09-11,419.2,Singapore
+ca4e9f72-1523-4b86-aa73-876a94a8ab58,Steven Gonzalez,2020-08-02,170.38,Mauritius
+64a60c02-a02e-43bf-b742-c6e427471c0a,Christopher Freeman,2024-01-12,49.46,Botswana
+deba0579-bfcd-4614-88e8-745c09f5d491,Alicia Miller PhD,2024-08-01,25.53,South Georgia and the South Sandwich Islands
+91428fa8-d1a0-40f3-8261-ddd4cd638d73,Kyle Green,2020-11-12,233.25,Singapore
+0197af3d-630e-430e-ba34-d85515185515,Kelly Ramirez,2020-06-20,31.43,Chile
+6ddebfa5-686b-411b-a688-eba8eaabccb8,Daniel Kane,2020-05-02,350.91,Mongolia
+c6eb349a-efb7-4091-b975-274a521a5909,Jeffrey Williams,2024-05-17,399.87,Martinique
+a64a4365-b2d4-452f-b364-22fba5ea8cfa,Rebecca Johnson,2024-03-17,192.65,Burkina Faso
+85f515ee-455f-4cda-8bc5-f9e6a34dd5c8,Isaac Robinson,2023-10-10,485.42,Bolivia
+bb941e12-7be5-4faf-bae0-dc7fa414d705,Richard Hughes,2023-03-06,242.02,Guinea-Bissau
+5effd118-4a11-4a7e-8a9e-ad5695f77294,Holly Goodwin,2024-02-28,343.77,Lao People's Democratic Republic
+4c115430-8b61-4801-b63b-9e28a170cd74,Michael Harris,2023-10-04,190.84,Burkina Faso
+98cede3b-65a5-4c54-b18e-7ba927d12305,Tamara Gutierrez,2025-07-12,263.16,United States Virgin Islands
+dda81b0c-2984-4550-b7d8-94b3b47cb8aa,Christine Lewis,2023-02-23,457.85,China
+d240e4aa-5214-4606-b7d9-258a0a0b7342,Andrew Kelly,2024-01-10,481.28,Kiribati
+e56a4ed5-4c0e-410f-ad2c-3af37941da85,David Torres,2021-08-03,444.02,Djibouti
+d5518e21-ecba-44f4-a7de-6c922767215f,Kelly Walker,2022-09-19,498.01,Namibia
+f727a202-6b59-4203-a3e2-4d3867bb0ac6,Edward Cervantes,2023-04-10,424.06,Sao Tome and Principe
+91f06544-d39a-47f6-ab5c-f10eb23a7d4c,Gary Morton,2022-01-24,238.55,Albania
+39cd14bf-ce74-44d0-9281-7e4fc2036e12,Jennifer White,2023-01-04,228.22,Malawi
+2bee37ed-1b53-4aae-961d-0211f4df4a60,Cheryl Spencer MD,2022-11-30,271.82,Uganda
+64c6fb3d-2db4-489c-acbe-43d875f980b4,Maureen Gray,2025-04-07,321.93,Iraq
+5d4558e9-8f65-41f0-9a6e-a16b9a3b512f,Debra Barber,2020-04-12,258.79,Israel
+e9b7a7cf-67b8-46bf-bcf0-3bf426747659,Adriana Armstrong,2022-10-22,246.24,Finland
+66882c75-478c-4a77-a892-a598c524ac44,Molly Maddox,2020-09-30,278.99,United Arab Emirates
+25d52c07-12ce-4934-8e24-b30dc59a25ee,Joe Gonzales,2020-01-31,423.08,Jordan
+ad0d886c-2378-4600-bc10-1ff330a43696,Sandra Oconnor,2024-03-01,191.03,Luxembourg
+606ed023-40f7-4b6c-b43f-df009223672e,Julia Boyd,2023-10-07,167.19,Luxembourg
+7d8ef422-daf1-4470-91a8-d69069178db0,Carol Little,2023-08-01,43.9,Guam
+7e1d4259-ce4b-40fd-991c-aa2f63c52c9b,Jennifer Brown,2022-12-05,328.11,French Guiana
+35d80b76-feb2-4e3e-87d7-f07243b4c8de,Sharon Simpson,2023-06-23,437.79,Niue
+cf285e7e-0123-44da-8adb-b4ae01444a77,John Tran,2022-03-06,289.69,Azerbaijan
+d0dc137d-8ed0-41a2-9b20-f550294d1276,Robert Taylor,2022-05-20,282.2,Japan
+60d1012d-cce4-404a-a06f-caf6838b442a,Elizabeth Taylor,2020-12-04,313.89,Guinea-Bissau
+d20ac097-5a30-4960-aaa2-40507f2954a2,Michelle Clarke,2020-05-16,33.03,Guatemala
+7cfc2ee5-0be7-46f3-8453-8c1b18649bf2,Janice Roy,2023-03-22,234.66,Solomon Islands
+7dd309cf-7c77-4585-8623-a0b9c28121f6,Ashley Aguilar,2025-05-06,184.23,Myanmar
+22885b6a-b673-4b19-a1c5-b90ecfd02944,John Knox,2022-04-17,58.3,Svalbard & Jan Mayen Islands
+6485ff3d-eadb-4911-8ef8-22dd61b36489,Heather Crawford,2020-02-13,241.63,Gabon
+dea155c3-6700-4005-849c-dbb1ea35b7b9,Veronica Cook,2024-08-04,19.7,Ireland
+d25e5f6f-84d9-4661-8b91-6c5658260a07,Trevor Turner,2022-01-09,158.63,Latvia
+4a767746-71c8-4eb7-90de-4ef71cee1053,Mr. Mark Bennett,2022-11-11,394.48,Solomon Islands
+679091e8-3e53-4ba1-b850-d9012dde306f,Melinda Williams,2020-07-02,33.5,Belgium
+7a286dd6-121e-45ab-ba4b-cc08962765d8,Andrew Williams,2024-05-26,322.48,Libyan Arab Jamahiriya
+36cb5ad7-518b-4a8d-a69a-584b66f23f9a,Ian Garza,2020-05-30,335.19,New Zealand
+10611097-bda4-4bfa-aaff-65a2434dfa95,Ashley Robinson,2022-08-05,98.11,Ukraine
+d520e37c-c8ff-4f3e-ac8c-4a80d813ca59,Gloria Gomez,2023-03-10,127.57,Haiti
+381158c7-a0e9-4c84-87c2-6bf009a1b95b,Todd Harmon,2023-08-26,478.21,Western Sahara
+44945067-3fc3-43f7-b1a1-4a8d2d8e0b9f,Brenda Gibson,2024-03-28,61.56,French Polynesia
+71b6d63e-c91e-4da1-b905-26b7018b608f,Jeffery Levine,2022-06-26,164.17,Colombia
+d6f1cd4c-ccca-4438-8c74-53cc3ad14b27,Sonia Lawson DDS,2024-02-29,483.48,Israel
+b0678a55-b3c2-4a7d-8d39-d420d8025b22,James Smith,2021-09-08,128.03,Saint Martin
+e44e8290-b878-4568-bc27-244953a85181,Michele Williams,2020-05-02,437.56,Sao Tome and Principe
+891e9a91-f4a6-4905-9f33-bb5f66c79497,Mark Walls,2021-12-15,94.3,French Southern Territories
+8a16c6c0-482c-449c-b7a5-d681dbcc4943,David Thomas,2021-02-22,483.02,Albania
+8eaf4dcc-1ee7-4c65-82e4-1740b550a26b,Walter Roberson,2024-09-22,183.35,Swaziland
+323b6c51-e281-4c6d-a0b1-50b695cccd7f,Teresa Braun,2024-12-19,409.33,Guatemala
+434d789c-e7a8-41d0-bacd-1dd2cf8ab11f,Kelly Mcgee,2021-08-23,385.63,Spain
+55c1a06d-3d7d-4135-8867-8e25a275891d,Christopher Hatfield,2022-06-06,196.22,San Marino
+ff108de4-e531-4d9f-a1e1-fcbb7f5fb3f9,Matthew Benson,2023-02-10,151.51,British Indian Ocean Territory (Chagos Archipelago)
+13839662-71b5-4d72-851c-81c8f57a946c,Mary Reed,2024-05-22,349.79,Paraguay
+b9c015ff-ed1f-4c3b-8fae-9853195139dd,Brittany Gregory,2021-10-12,315.46,French Polynesia
+df67fffc-8b0a-4a9d-8954-a0ffa6ec0082,Charles Lester,2025-05-14,331.27,Samoa
+b9c4b2a6-c112-48b8-8272-a5be6817772e,Michael Perez,2024-09-04,64.02,Nigeria
+19f47cda-6c6e-4354-9117-ba94fd8ef98f,Destiny Hall,2020-11-04,164.0,Cameroon
+e2e4b56d-5834-4465-a154-71debe26fbb7,Linda Mills,2023-11-20,445.6,Norway
+e16cd37f-8d31-4df0-9263-0dff2672d8a7,Bryan Dudley,2025-01-29,168.05,Turkmenistan
+e77bb226-4e0a-4e94-af79-c6b81c41181c,Nicholas Mcguire,2025-04-21,229.64,Montserrat
+2f5f8dbc-c428-4203-8480-ae0ffa1701fe,Alejandro Kim,2024-02-13,391.77,New Caledonia
+d52f9558-528b-4440-a74f-b80148253a35,Brian Townsend,2024-06-09,78.67,Belgium
+815c0a32-0e14-49a1-b11f-31b68683eb2c,Lori Floyd,2020-10-08,125.84,Belarus
+04dc98a8-baf5-4d06-80c8-1abba01e9472,Jessica Carter,2021-10-20,58.7,Chad
+c9e8729a-db73-47ac-91b8-3ffb49ab1782,Shawn Vargas,2020-09-13,437.66,Malaysia
+4a0722e9-0ed3-46c3-a7e0-3bea8ed021b4,Mathew Ford,2020-02-17,321.26,Sudan
+1125e146-c95c-4ec7-9aff-7ee358e88703,Christine Murray,2020-11-26,80.57,Aruba
+a7be695f-db81-4454-b32f-5df1376fa2a8,Mark Glover,2023-01-27,353.78,Swaziland
+852ba758-e774-4244-9ac2-80c5ec0fa7ab,William Graham,2024-01-23,135.38,Macao
+c4f46d0b-52a0-464c-a796-81c0f3563609,Carla Sanders,2020-08-02,46.31,Denmark
+c4940b6c-1318-458b-9ab6-355047bef699,Chelsea Ramos,2025-02-08,349.01,Maldives
+827f5976-782c-48fa-a707-bc182e076565,William Key,2020-07-05,420.98,Hong Kong
+f3793378-4c22-4034-b4e0-295890508336,Laura Smith,2024-10-27,223.19,Ghana
+984fc2c7-6abd-449c-b7e7-c73fee5688f0,Amber Ochoa,2025-06-30,432.51,Pitcairn Islands
+ecd58477-173f-4d8b-839d-4fdccd24d64c,Joshua Cross,2020-02-28,210.98,Macao
+47374abb-1eeb-4c54-9414-408f31265d98,Maria Taylor,2022-06-23,201.73,Peru
+0fbcc75c-25b4-41aa-9405-005ea36ec95a,Carolyn Ibarra,2025-04-09,419.03,Turkmenistan
+43158103-92c1-4b5d-8f1b-2ba21507f171,Rita Brown MD,2023-03-03,417.12,Estonia
+d44ce052-03c3-4779-8a95-944a8c0022ef,Christopher Williams,2022-09-23,396.42,Honduras
+d750bd61-ee96-4807-958f-aa2d8ffff388,Terri Wallace,2021-06-17,271.17,United Arab Emirates
+f65cb9fb-7603-4d25-ba67-4dc27d02b7ff,Debra Williams,2025-04-29,51.18,Paraguay
+2babe7e0-3a60-4d78-ac67-d258b04560bc,Charles Crawford,2024-03-01,456.83,Latvia
+ce91c8a2-38d5-4844-8659-26d9b1c0f5cf,Margaret Miller,2025-04-19,36.33,Saint Martin
+640c3674-7cd8-44fd-8ac0-22356aa06675,Mrs. Lindsay Herman,2021-03-22,299.43,United Kingdom
+e6f25d8a-5b41-4172-b2d5-984169b007ae,Miss Julia Scott,2024-01-24,195.34,Seychelles
+941dc304-1bd2-4603-8252-8f84bc466189,Kayla Duncan,2023-10-21,197.06,Kiribati
+8e8f4a95-3d06-4cfc-ac73-4862c3a7a78e,Brittney Kemp,2020-05-02,104.5,Eritrea
+f47db564-e1f5-4107-9d64-a90cea33f3b6,Dominic Chen,2022-09-15,306.22,Costa Rica
+608ad030-7958-4191-a271-b74ec0223c4b,Carrie Stanley,2024-06-05,250.48,Venezuela
+56e8f37d-d9a1-4614-a045-5e5b84665790,Jesus Davies,2022-12-24,431.75,Kazakhstan
+b7c2395c-d68a-44a0-903c-791d1749cd1a,Mario Price,2023-10-10,409.84,Belize
+1c92e6f2-668c-4a94-98ae-6c4fcb559006,Brenda Collins,2024-04-20,215.79,Liberia
+43a1a658-4bd5-436a-8f5c-540328079f20,Donna Thomas,2022-08-29,125.71,India
+664869ba-bc26-4606-b6ee-0059609aa1e2,Albert Arnold,2025-02-26,422.24,Bulgaria
+198f8a58-3ad8-4363-813c-cd0f148e89f7,Jonathan Gray,2022-11-28,212.47,Mongolia
+116f6b36-a394-40ec-8f20-79976e7fa983,Valerie Guzman,2020-10-31,51.09,Austria
+aeb8a52f-aecf-4e52-b038-a0e9a6bbe94b,William Hancock,2025-03-31,206.33,Iraq
+16740a6f-b76b-4501-9cf8-75cc0afd79f8,Annette Lewis,2025-07-13,11.57,Italy
+041bdec8-d93a-43da-aa17-fb83765d6a3e,Brian Pittman,2024-06-30,239.76,Bermuda
+0561c3e7-3e7a-413f-9a9c-a329d043f13f,Anthony Nelson,2020-06-03,355.76,Colombia
+50df397c-9c4c-42d4-9eef-e0ee8fa95cd1,Mary Frost,2025-06-27,232.31,United Arab Emirates
+4eab4747-f2cb-46cb-816f-eaed219423d8,Cynthia Giles,2021-11-21,495.94,Kiribati
+2e06fc2c-7af7-4170-8d4f-4fc6f49d56ec,William Williams,2020-02-03,382.55,Western Sahara
+74132ebb-75db-41db-b7cb-7ba2a897d7fa,Alexandria Bates,2021-03-24,417.52,Senegal
+64a4928c-b86f-4113-ba65-58ed38c876aa,Kristen Christensen,2020-03-08,210.27,Poland
+35f43220-6703-4e92-941c-be5b9a499fba,Mary Chen,2021-07-07,116.58,Singapore
+7dd945bb-8ce3-4c64-909d-52be1d6fe2e6,Craig Vasquez,2024-02-19,218.71,Indonesia
+1da3b4d3-4198-438e-81f1-ed151ce99dc3,Bradley Wilson,2023-01-05,484.4,Guatemala
+796eab46-ee51-4a47-a631-ca34b30e591d,Paul Olson,2022-02-01,160.76,Comoros
+d4f3a0a1-488d-481e-a330-86e11a35cc6a,Tracey Anderson,2020-04-26,451.85,Western Sahara
+8d5bfa77-c22e-461b-8298-4203948c3dbb,Carl Cox,2025-06-14,261.94,Tuvalu
+1ca91dcd-513e-4328-bb72-edd06de30670,Colleen Smith,2024-08-06,63.08,Aruba
+10ff9c9e-085c-4e14-aa43-009cee0d140a,Daniel Mills,2020-11-29,234.11,New Zealand
+5164753b-fa6d-4619-acb5-d765fee16c9e,William Griffith,2021-01-26,69.5,Cocos (Keeling) Islands
+7576142a-6e7d-43e6-aa0d-eaca90290be7,Annette Kim,2025-03-07,436.26,Taiwan
+4184803e-7fd7-4013-afac-ddefbe7978f6,Grant Williams,2025-02-23,196.7,Taiwan
+251fc337-bd50-4fe0-be4d-57c1ec2ed00a,Kyle Santiago,2020-03-11,161.66,Bhutan
+8a8e761a-c754-4b5c-969a-af8b8e09d204,Lawrence Morris,2022-10-05,291.71,Central African Republic
+3d52ecc0-bc2b-4fe9-90c8-0e1577037e3a,Damon Brooks,2021-10-14,92.85,Equatorial Guinea
+e231f6f8-d5bf-4994-a329-0ceb1fe967ad,Tracy Burns,2021-01-15,58.85,Jordan
+b935ff5d-0bd9-4683-a981-b515d6d60110,Jeffrey Morris,2024-12-30,228.36,Switzerland
+5e7a7599-255e-452a-9d67-0125240dc086,Lindsay Spencer,2021-12-03,100.95,Portugal
+4195fb7e-d478-41c8-9d73-3150fc003efa,Jeffrey Taylor,2021-03-29,38.49,Syrian Arab Republic
+f9dbd586-7b5c-4ef2-aea3-cd4c05e650a0,Kimberly Lowe,2020-12-25,464.6,Cameroon
+01f28f49-1287-4d07-9c5b-c87c7e0886ad,Andrew Humphrey,2021-01-11,380.14,Mozambique
+bc5f63d6-d19b-4f04-bbcb-39dd99a84300,Gail Jones,2021-03-09,278.84,Solomon Islands
+82cf4bec-1a76-4415-bc4f-2dd8e6d6f374,Caleb Wolf,2022-07-31,247.66,Madagascar
+9dc5c69d-1fb6-470e-b5a7-c303ac129835,Kathleen Garcia,2024-02-09,24.07,Greenland
+39537bd2-785e-4bc4-a1ef-4301abf6be02,Morgan Garcia,2020-08-18,365.0,Hungary
+e1444de3-966a-470d-84d4-946f2c6a7c56,Sara Fields,2024-06-28,476.28,Antigua and Barbuda
+c43ab2ca-ba04-464a-980b-b3927453f133,Christopher Fletcher,2020-04-28,39.7,Finland
+a461bd6d-1294-4019-b17c-aaf56da7c8b3,Laura Thomas,2020-06-02,331.64,Angola
+ae64deb7-7a5f-424b-86c7-9b99883932b6,Amber Gonzalez,2025-01-22,425.7,Hungary
+98f5cc59-e9ed-4f6b-a466-2ddb699b04a9,Derek Mathis,2022-06-11,448.54,Morocco
+764893a8-ebf8-4c71-ae98-e9c72643c4e6,Brian Sanders,2022-03-26,400.68,Bangladesh
+bc89471e-6b14-4f2f-b82d-adceae58060d,Jessica Green,2021-12-28,353.95,Armenia
+b98c1445-3b0c-4716-8bba-ae2a670a1c5b,Dawn Morris,2022-02-01,37.58,Swaziland
+c26c6a53-980f-42d3-a4bc-453a0be479a4,Johnathan Hunt,2020-02-12,462.77,Estonia
+042ec323-b1b7-42af-ae2c-b443b7e9fa79,Alexis Blackwell,2022-11-12,303.26,Chile
+7607c52a-f12a-47d5-ace7-fe9276bfc909,Harold Sutton,2024-12-16,248.92,Netherlands Antilles
+f3f1608e-27b4-45da-96ac-9dcbd37c0ce1,Steven Johnson,2023-01-03,22.64,Serbia
+b9fe4840-54ad-46aa-a310-403b7ff8cef7,Kayla Kemp,2024-12-06,86.42,Gibraltar
+f821eecd-9e0d-45ca-ad6a-566cb6d618f9,Aaron Nguyen,2021-07-14,189.91,Sierra Leone
+b5e44e99-ab77-4f1d-9870-588f9dce4366,Matthew Zavala,2024-03-31,307.2,Timor-Leste
+41a9d819-f4f6-4078-86d0-36393d895bd8,Dustin Hunter,2023-08-26,207.82,Bermuda
+85258713-bb0f-4c07-9632-db9d497fa823,Michael Taylor,2020-01-03,486.58,China
+5e47e172-4738-4429-975e-edd0b069e133,Douglas White,2020-07-19,331.82,Brunei Darussalam
+fec4b86e-d591-46de-ba61-d811a7f872ee,Laura Jones,2021-10-26,236.71,Comoros
+cf7be340-7ebd-416f-a846-5383479887e3,Olivia Christensen,2025-02-15,222.3,Ethiopia
+a37c9d4b-6faf-4dce-b755-49b19b323d1d,Kristina Jennings,2020-07-05,185.62,Guinea
+58d1b465-d48c-4462-a594-44f07c3fccce,Kimberly Silva,2020-09-17,112.81,Turkmenistan
+088ac413-55b5-4caf-9cfc-49ffa2f7bd9a,Tracy Booth,2024-05-05,47.27,Lesotho
+dfffa4f4-a21a-4add-94f0-37003ff39075,Edward Potts,2022-10-05,373.96,North Macedonia
+27dde5ec-6e06-4b84-a25f-19881b954c9e,Jessica Nixon,2024-10-23,317.61,Zimbabwe
+e34cf350-c231-44bd-b697-8747d57fc21c,Kevin Esparza,2020-05-25,320.11,Mali
+d15a9ad9-9402-4b8a-b1b0-c4fdb092d0bf,Kathleen Sanders,2020-06-03,345.31,Iran
+4ff896d0-3c35-41b2-90ca-bc2e6afe4688,Michael Bell,2024-03-09,475.99,United States Minor Outlying Islands
+f991a45c-5256-42dd-8dbe-479c13491093,Robert Anderson,2022-04-11,109.53,San Marino
+197741ab-aafc-4568-9dfb-5f5c59f3a243,Amanda Knapp,2023-02-01,152.41,United States Virgin Islands
+8db380e5-9a8b-4f5b-af9e-a2ab713fc095,Lauren Boyd,2024-03-31,68.11,Honduras
+8dee56fb-a6fc-46d1-9275-24e2a1bee580,Christopher Chan,2023-12-21,439.59,Peru
+304b4d7f-d758-4783-840f-36c82088dbf6,Mikayla Cortez,2025-01-28,339.58,Antarctica (the territory South of 60 deg S)
+ffd24f41-ee84-4bf4-938b-05d97523d666,Lisa Cordova DVM,2020-08-08,23.67,Benin
+004a1da5-4696-485a-b828-10920ccfee38,Carol Harper,2023-07-10,377.53,Suriname
+75694752-c7c3-4368-b324-c34cd5a0cdd3,Tammy Davis,2022-05-20,46.82,Dominica
+6cccf708-f86b-48f5-af6c-e53658bd6700,Tammy Moore,2021-12-17,184.4,Montserrat
+b0117c77-bdda-47b3-8983-567a2a70ecbf,Dawn Mayo,2021-08-22,497.59,Philippines
+ca1d2346-8d89-43a2-bf6f-4b7ab8f270da,Laura Johnson,2020-06-07,397.99,Japan
+50e99024-9757-4b69-a46b-02cf37e11828,Ashley Haas,2023-05-13,499.09,Tanzania
+df6adf38-1c23-48ef-ae75-1348e49d97e9,Amanda Lowe,2021-05-24,199.12,Malaysia
+77af5b01-5a6d-49b3-beed-68303fa24833,Rebecca Andrade,2021-06-23,392.13,Denmark
+78f0ef34-0598-4121-be65-a10d44436c3d,Michelle Williams,2022-06-22,429.57,Croatia
+fe6044dd-3a0c-40e4-87a2-9dd12868c632,Elizabeth Miller,2021-08-27,316.76,Kazakhstan
+2618e026-ea20-4e24-a319-4a1ae0cd51af,Erin Anderson,2025-07-17,194.5,Honduras
+b69e854e-802a-427a-be4a-f941bb23de25,Kristina Thomas,2023-02-15,293.97,Seychelles
+3c047116-4d16-4537-bc0c-9e6078a3701d,John Burns,2023-09-27,119.81,Tunisia
+b1e3aef4-b9a6-44f8-ba14-6b05f3d43059,Deborah Banks,2025-07-06,322.16,Finland
+da852ee4-034d-43e4-947a-b47e165fe53a,Juan Valdez,2022-04-05,19.55,Brazil
+06f23df5-fdca-4f8f-9aa8-59c391e95e3a,Regina Williamson,2020-05-19,250.15,Niue
+ca07b41c-47f3-43e8-a3a2-35c81b0da791,William Pham,2022-01-13,45.84,Greenland
+0b0f02dc-d951-42c9-b8ab-cc856f040922,Theresa Hernandez,2024-06-26,319.29,United States Virgin Islands
+585b9fb1-db46-4e5f-8822-8ff1e07df741,Audrey Rodriguez,2024-08-28,483.73,Saint Martin
+5a5bf035-d6d4-4c83-a200-e96b4cee563e,Justin Rodgers,2021-09-04,129.57,Bhutan
+bde08c6f-f413-4439-b274-d8deaa537499,Casey Berry,2020-06-18,72.55,Somalia
+911bba15-6a5d-41d5-a452-5d2b69614b3a,Ryan Smith,2022-03-07,426.7,Guinea-Bissau
+947ba41f-d6d4-4b97-ad6b-3acd8d8fefa1,Robert Garcia,2021-04-02,48.65,Greenland
+fc42864d-5f6b-45e1-b27e-742ab22706be,Pamela Simmons,2024-07-13,485.92,Algeria
+88dc370c-a606-46dd-bbfa-0cbf45bb4116,Glenn Gonzalez DVM,2020-02-07,277.73,Slovakia (Slovak Republic)
+955fcb8a-6485-4f39-8bc1-a6a94aa3531f,Cody Smith,2022-04-02,365.94,Qatar
+3096c1e7-5b74-43d8-93f6-019cfc494e0c,David Black,2021-02-01,177.03,Costa Rica
+1111eccd-7dfc-4fab-bb11-7a413ed658eb,Scott Blair,2021-04-05,421.42,Lithuania
+bd888901-c9eb-4a56-8eb7-d96d81b2f1ad,Mr. Cory Chan,2020-01-12,273.99,Samoa
+5a33dc1d-d16c-4cf2-850a-f4b2882acc83,Kathryn Sutton,2022-10-24,372.0,Monaco
+44528265-054f-4f6d-85e1-d0096e022510,Ashley Burns,2021-12-07,421.04,Kuwait
+b0afaf30-661f-4907-95c9-50bfeedd7856,Logan Mcclure,2020-02-29,93.01,Turkey
+d766d470-cb73-47a3-9100-68b85702b27d,Marc Allen,2023-09-23,371.03,Heard Island and McDonald Islands
+8a2ae26a-c3e4-4f75-83fd-37a8e084bc18,Grace Johnson,2024-02-21,495.93,Kyrgyz Republic
+4540012d-158e-4430-b5f2-7369fd5989e6,Ethan Flynn,2020-01-29,427.74,Cocos (Keeling) Islands
+e0990357-dfc7-4f05-9633-795ab2b8e60d,James Barton,2025-06-25,233.19,Argentina
+03f4e8c2-de8e-4cf5-b364-1fb6aa03375a,Julie Morris,2023-03-28,460.26,China
+f2ea7993-6b15-43b3-a964-20b3aea7f1fa,Melissa Austin,2021-04-16,206.99,Sri Lanka
+e95da9e1-66b4-469d-9a4c-33a1449669ea,David Rogers,2022-08-17,418.94,Libyan Arab Jamahiriya
+71f473f5-c167-4d31-ba7b-305b38b1185f,David West,2025-08-04,119.17,Seychelles
+b61af1e7-cee9-429d-b36d-6314156f6cc0,Jennifer Cox,2022-10-03,254.58,Hong Kong
+48b7f266-5a01-4033-9968-99017ce65ee9,Heather Williams,2024-11-02,29.8,Denmark
+2c6ef7ed-a5a2-4be1-b8c5-6db7147c0cf2,Rebecca Hubbard,2020-10-02,243.25,Congo
+b9caae45-7f87-420b-a4a7-c6a502cb4dd6,Jo Mccoy,2021-08-25,375.65,Italy
+ff0cc97d-0e9b-468d-b88a-80d9973fe68d,Robert Gonzalez,2022-04-03,423.2,Tokelau
+8639a387-910c-4f4a-8a61-01fb55d56413,Ivan Murphy,2025-06-09,61.95,Guernsey
+9bda0325-58ac-41b6-8816-45e09c83f04e,Susan Gardner,2020-03-04,474.15,Sao Tome and Principe
+12f3a6c1-e08d-4cdf-b092-902b51099c1a,Alexandria Woods,2024-08-11,351.89,Malawi
+4fd0c3ed-b2ef-4fea-b6f4-e784253dda66,Brett Martin,2024-05-02,319.49,Sao Tome and Principe
+bd806786-6382-436e-a3c1-6fd3fb202abd,Christopher Reynolds,2025-05-06,365.4,Cocos (Keeling) Islands
+9ca56baf-8bed-4a68-87cc-28e55b44b7d0,Elizabeth Clark,2020-05-12,400.27,Jersey
+0ef7be12-846f-426d-b214-906947392aa5,Robert Maddox,2020-04-04,443.07,Guam
+c17c0414-c6be-4a91-87ad-fd5381a61c70,James Peterson,2022-02-06,330.0,Tonga
+cb16c9f8-f124-4836-91a5-e220ad16c56e,Pamela Mosley,2023-04-01,474.31,Puerto Rico
+0bb3c278-ddd3-4d98-b2a6-6cdb7c1150a7,Matthew Brown,2023-03-07,88.98,Norway
+4a6fc03f-48e3-4124-9dc3-d49a69b8223f,Michael Acosta,2023-02-09,219.03,Kazakhstan
+f9ad69b1-a2cb-45e0-8a83-69031816f1bf,Teresa Russell,2022-01-13,377.79,Kiribati
+832815f7-cf0d-4ac1-be2a-5dd1b1cfd56f,Faith Oliver,2020-09-09,421.52,Anguilla
+f807b7d9-e494-482d-99fa-ba01a03b686a,Miss Maria Willis,2024-12-18,336.46,Ukraine
+563906a8-538c-4229-9d58-ce187f0d675c,Richard King Jr.,2023-04-10,349.39,Peru
+a7a5c278-a5dc-49c5-9bab-bbc859828b33,Rachel Salazar,2020-04-08,497.82,Fiji
+c33ac6d3-4427-4e49-9bd3-256debe44de0,Kelly Smith,2021-02-27,391.16,Sierra Leone
+a452ab80-bdca-47b1-a11d-e0098832f31d,Mrs. Bonnie Chavez MD,2021-05-28,348.39,Jordan
+187561b9-7028-4b01-8c46-f0e6a5604f31,Benjamin Baldwin,2020-04-01,378.43,Paraguay
+a1038b57-22d6-49fa-a040-bd15c517d8cc,Jessica Reynolds,2025-07-21,23.64,Latvia
+b065b9c0-bd96-4195-8d32-dfd9e36f2173,Jordan Murphy,2022-04-25,356.37,Honduras
+a7b8a2ea-9207-476a-b421-4b3ed7f7fcde,David Gomez,2025-01-09,149.02,Honduras
+7a0143f3-2d4e-40f2-b647-761b8efd231c,Chris Sanford,2022-08-06,13.59,Palau
+927a9a32-4a3f-4350-80f8-c3e70edfccbe,Jacob Hendrix,2021-04-22,173.85,Japan
+da456608-b5f1-44b9-aa04-7e12049ac014,Seth Sanchez,2023-08-31,188.22,Azerbaijan
+0fcb1051-eb59-48f8-b69a-784939db8e61,Robert Bruce,2020-02-23,233.38,Armenia
+6cea3996-90b1-47bc-a72d-1def47ba2769,Michael Phillips,2022-11-24,38.68,Montenegro
+258afc7b-e885-4896-91a6-429f3fa1bd5c,Paul Graves,2025-03-08,150.85,Namibia
+988ede51-b744-421f-b495-077f34106ca4,Jessica Gray,2020-11-06,133.5,Kenya
+778ffc40-b003-4cb3-97c5-40a4ce99c2c7,Nicholas Lee,2023-07-31,221.68,Sao Tome and Principe
+50c9a2ea-3b61-416e-9ff2-f3df62961b38,John Cunningham,2024-07-31,323.05,Tuvalu
+d53c2b56-619b-4d58-879c-136ca0fcad65,Luke Green,2023-11-02,292.13,Cambodia
+df4bd599-da69-460b-8117-88ee21cae63c,Brian Johnson,2024-01-28,408.86,Saint Kitts and Nevis
+60ce0745-a20e-4ca6-81cd-cb9462757724,Allison Williams,2024-06-01,166.72,Portugal
+26b5d0c2-35a1-4244-ae67-db4023b2964b,Andrew Hester,2020-04-11,302.67,Solomon Islands
+aed3e728-2357-41e0-8ed3-0f060f5fe4e2,Alejandro Ryan,2024-05-24,45.5,Luxembourg
+21c320af-72e1-4c2e-8a8b-f106988b3bee,Breanna Schroeder,2020-05-14,472.14,Guam
+bed615ac-7a90-4cfb-a14f-2983f6645db1,Judith Rodriguez,2020-09-03,62.07,Italy
+607c1cb7-0c37-4af5-af19-3b45e706fd7a,Stephanie Aguilar,2023-06-12,364.23,Japan
+466cab26-2c1e-46e6-9e77-b6ab41060fe8,Catherine Sutton,2023-05-25,457.64,Turkmenistan
+f3bf7921-b79a-49b3-9d7a-19fa6e6ed6ef,Vincent Payne,2021-12-05,30.29,Somalia
+402ec9d5-45be-4b35-8025-1131621f816a,Michael King,2020-11-12,375.42,Sudan
+760fedb2-0b61-4e11-bc26-94f271f78d45,Erin Perez,2023-08-20,234.74,Gambia
+11eae18a-24c9-4939-b5fd-d9d32f466e64,Daniel Gomez,2022-05-11,231.59,Slovenia
+31fcc16b-041c-4cc2-8b09-9a3e2ad1d72d,Kayla Ross,2020-11-16,66.11,Philippines
+0221869c-7fad-4c67-b392-1dcdd0aace1d,Christine Boyd,2022-07-12,266.24,Philippines
+1bcb36df-bc62-4bf2-8f8b-29dc6200c937,Christopher Griffin,2020-04-22,16.58,Bosnia and Herzegovina
+d42039a5-308a-4057-9d23-8d28a104b248,Kristine Alexander,2025-06-08,215.96,El Salvador
+5b1209bc-2495-4521-af70-29ad04977cae,Christina Moore,2022-06-04,217.23,Guernsey
+ef881c68-373b-49c3-8618-c49d59a780d9,Elizabeth Vega,2023-08-27,227.02,Sierra Leone
+44025d8b-9c88-40a0-855f-91704145b759,Ryan Acosta,2020-09-10,152.62,Guam
+a05ef4ed-da69-4c52-9ad7-c72b2a98377d,Anthony Cross,2022-02-17,85.29,Guyana
+bea20422-512b-44ea-ad53-a0b42ee6958f,Krystal Lee,2023-07-04,81.62,Albania
+c36842cc-02a1-4fb1-b5e5-b09295302d6d,Andrew Daniels,2020-04-16,286.15,Albania
+d2308463-3448-4ef0-ae11-db45b92c68e2,Nancy Bell,2023-08-26,104.35,Netherlands
+bfdd3ed3-1ef4-40e7-89bd-c4713ece7177,Lisa Wallace,2023-04-06,228.28,Isle of Man
+fdfe7b73-9f38-4e91-9874-b0c2cefc3002,Holly Miller,2020-07-20,183.78,Turkey
+76e6dd8b-b12c-42fa-9ce0-d732c529adae,Rebecca Green,2025-08-08,132.2,Jamaica
+e560471c-1478-4b3a-bdd7-a1b816ee5a2d,Cory Dixon,2022-08-20,58.64,Eritrea
+b77d6683-326b-47ec-a67b-a0ef202b7424,Joseph Gill,2020-05-24,74.32,New Zealand
+e8d315b8-20dc-4c9a-b429-516c49f910ea,Adrian Williams,2023-03-31,185.17,Saint Barthelemy
+61c72200-c3d0-401a-830f-0ebb6c8d3ea2,Adam Barnett,2020-10-27,324.49,Anguilla
+6ef28d5a-2dff-4712-9434-aff8617e6b7e,Donna Smith,2021-09-27,497.5,Dominica
+74956d46-778b-4680-939f-8a1630c7f902,Rodney Chen,2024-11-18,112.83,Colombia
+69eff436-2fbd-4af1-b2ba-c14f78f4bece,Mr. Thomas Stewart,2021-02-27,155.98,Burundi
+33f174db-8da0-43af-8947-af9ce9a4ffd8,Erin Berry,2020-06-13,162.74,Czech Republic
+fc6fe386-7063-480c-8686-5051a42a1b95,Andrea King,2020-12-05,346.69,Montenegro
+f8d83b4b-177b-48e7-aa0c-5284d1eb03fb,John Holmes,2023-12-29,418.46,Cuba
+c3842a48-9882-4802-9005-19b74e351bf6,Ashley Mitchell,2022-08-06,386.78,Israel
+7341869f-e5a7-4ccd-8109-913d4a914b51,Edward Johnson,2021-02-15,440.41,Nepal
+ae28a88d-1606-444e-93b5-33aa10af9e01,Amber Sims,2021-03-13,300.12,Andorra
+42755cd1-f31a-4cb5-bcb2-6a3d5f12d1de,Laura Kemp,2021-12-24,176.64,Panama
+e472da30-7e25-4d9c-8169-2f1d169e6cf4,Rebecca Patel,2023-10-08,29.41,United Arab Emirates
+48c0fdcd-d591-44d6-afe5-b537ac93a0c6,Jaime Leonard,2022-06-17,337.78,Benin
+509ede08-43ab-44fe-93ed-480e9ca8443a,Mr. Oscar Aguilar PhD,2021-12-30,224.81,French Polynesia
+28fdd001-9218-4e8f-bbfb-95835820ce09,Stephanie Smith,2024-03-17,380.92,British Indian Ocean Territory (Chagos Archipelago)
+f28d5bb3-c0b2-4006-bb18-730b5b1e5c77,Ronnie Miller,2023-03-09,437.93,Dominican Republic
+4e8e4b70-2f87-4c4e-8407-6a79818e434c,Stephanie Dean,2020-08-14,329.04,Gambia
+76b38611-067e-42b0-ab09-af5789d2079e,Anthony Cooper,2020-09-13,80.19,Tonga
+3151b659-0a1f-46f1-8bef-24413a864131,Erin Johnson,2023-06-05,63.79,Slovakia (Slovak Republic)
+4b3e90f5-8ded-44da-aa12-e8de2a55546f,Michael Castro,2024-09-07,467.17,Swaziland
+9362594f-632a-4249-b59a-60d0bd1a0f39,Jennifer Ortiz,2025-04-12,367.05,Liechtenstein
+654d2a44-370e-4333-b314-32e232b2112e,Crystal Carroll,2023-05-01,298.28,Cayman Islands
+76788388-664c-465f-a1cb-85d6804b510d,William Gutierrez,2023-05-09,477.94,Anguilla
+e5b9ac34-aa59-4e82-9eec-1c35a1241b62,Sydney Castillo,2022-09-23,337.79,Reunion
+27524aff-c9a5-420f-83c2-b6f5b0109e1e,Anthony Jones,2024-06-01,444.77,Cape Verde
+598a0e06-c7bf-422d-8c0e-edce4a7b6d3a,Michael Medina,2020-09-16,445.78,Maldives
+b9b0ea07-308e-4943-8262-1998588bdd71,James Campbell,2023-10-29,17.53,India
+8301a04c-e977-414d-9cf3-6b3eeedaeb41,David Thomas,2024-01-13,389.21,Seychelles
+dd381816-0eed-407b-8f2b-9c5ba9841030,Renee Perez,2025-03-05,268.02,Austria
+bbb080e8-663f-4d24-8118-9b2786956573,Alexander Simmons,2023-08-17,99.0,Isle of Man
+eb4bc882-6b0d-4992-a6d5-472dff65651a,Carrie Mason,2022-10-24,47.93,Poland
+eb50d75a-abf5-4220-9f02-a15b32d2606b,Mrs. Sandra Hanson,2022-03-08,446.17,Guinea
+fb9ea761-a964-46c2-9aef-06fe65f830df,Mr. Robert Harris,2024-01-30,37.96,French Guiana
+27838e44-5290-4daf-af2d-c1b386a3808f,Kyle Black,2020-07-21,487.76,Liberia
+1b5a329d-40f2-4492-a1a0-33a9529937c6,Jeremiah Stewart,2023-07-13,395.34,Sao Tome and Principe
+c52fbc10-0215-4973-a1e3-f5213dccbfc5,Cynthia Miller,2023-09-02,155.64,Cocos (Keeling) Islands
+c9eae9ad-bc16-41b5-ace4-7c7c727e2d09,Dr. Alexis Rivas,2025-06-15,130.08,Pakistan
+b7d75dc6-8491-417e-94f5-c0aef59f963c,Susan Williams,2021-05-16,498.1,Namibia
+64584a30-7112-4d83-b1be-4875220ab882,Anna Spencer,2025-02-25,182.17,Paraguay
+8e563a91-494d-4cab-9fad-14aa128499d3,Stephanie Mcneil,2024-08-02,250.24,Mayotte
+3f2a29b8-7be5-492d-b0e8-c376d8f4a988,Robert Espinoza,2021-02-20,247.17,Saudi Arabia
+e872bfb0-37a8-4e4b-94b0-74e1606e0c55,Amanda Gray,2022-05-03,295.05,Singapore
+67055b7f-3ca2-4435-ac4a-0ef8e2ba5758,Sarah Smith,2022-02-19,420.88,Kyrgyz Republic
+9c840812-0895-4e86-bb00-1b953605505f,Caitlin Moody,2021-01-16,470.58,Costa Rica
+c9965791-44fd-48cc-8a51-155e74383144,Mary Romero,2021-11-28,443.07,Mongolia
+d05a4c59-acbc-4138-aec7-b0e351ab4fa6,Harry Lane,2024-06-09,424.63,Iceland
+b9c3c3f3-15d4-4767-a22d-a20606a1ab59,Allison Bridges,2025-06-05,90.34,Cote d'Ivoire
+1e7d9b7f-7358-4230-8e3c-09cd9e579033,Steven Brown,2022-09-09,108.45,Mongolia
+a64de7be-16e2-441d-adb9-685a4e286cc9,Richard Garcia,2023-04-13,79.71,Iran
+c52e9cfb-854d-4f88-b7ae-e233aafe8c79,Jessica Eaton,2021-04-27,25.18,Cook Islands
+31bd144e-dec2-4d68-a347-a3baf4570c95,Pamela Daniels,2020-02-20,96.35,Liberia
+65c470d7-1c85-4391-ab93-ce6d89b6a974,Carolyn Garcia,2025-02-27,185.28,Isle of Man
+bee1bf35-2aaf-4f39-964a-93068db25e3c,Crystal Hill,2024-02-11,234.83,Saint Pierre and Miquelon
+2e44f480-fce9-4443-9d9f-02a4b268bbc4,Timothy Sanchez,2022-12-08,291.0,Somalia
+1fb69c1b-2f01-4405-8115-5a2971bd072a,Pamela Brown,2024-12-28,214.97,Finland
+b2c02604-1247-4380-8d4a-4c6b38cd7216,Alexandra Clark,2021-04-13,307.47,Gabon
+22acf7a1-3b89-4355-98df-8045781527d4,Jennifer Friedman,2021-01-10,168.51,Ghana
+ade0b42c-8f85-4230-b785-0e116504a5a9,Katie Carr,2022-04-24,476.19,Comoros
+da0c803a-5b30-4224-aa1b-56f065a76e03,Charles Rocha,2024-11-20,171.21,Malta
+b5e5300e-fcfa-42d5-85ef-280e89292b2b,Michael Ingram,2025-08-10,80.2,Tanzania
+a7902a4d-dd2a-42d5-822b-b3a23bc7cadd,Kenneth Hooper,2024-12-04,297.08,France
+c4a4aa4b-540b-41fd-9cb4-d4d383c61d15,Jasmine Pugh,2024-11-23,124.26,Guernsey
+97fbd4ba-7940-4464-aa79-fb97fcfe6a87,Alexander Rice,2020-06-27,350.53,Switzerland
+f128f0e5-0e53-4e8b-9861-d2a4efdd8cbb,Matthew Jordan,2020-11-29,74.11,Bhutan
+58579aa1-d26d-42f2-ae01-5760e595a59a,Cassandra Walsh,2021-04-16,57.72,Bangladesh
+af29bf8f-8242-459c-817d-50dba9bdf162,Jacqueline Jacobs,2024-03-13,304.2,Brazil
+9dd275dd-20bc-44d7-9595-ee3989b8231d,Patricia Meyers,2025-04-19,380.97,Mozambique
+86eabd07-aa61-4117-8ca3-8cd19767737e,Carla Jackson,2023-09-14,170.54,Heard Island and McDonald Islands
+f192da98-f944-4bb8-bdc2-723efbb1cd7c,Stacey Maynard,2020-01-20,490.52,Kuwait
+e2a6b341-ed27-40cb-8767-f0b37af845d2,Bryan Richardson,2024-08-11,83.33,Mauritius
+2e9e94bf-e768-4a9e-8f69-cbd98127e965,Debbie Hernandez,2020-03-06,488.26,Monaco
+bde03a13-ff29-4750-af73-af69973c01bb,Evan Jones,2023-12-27,494.96,Belarus
+92b15eab-1789-43c0-b83e-b2901aafe21c,Sherri Wood,2023-06-24,198.45,Uzbekistan
+66b0750a-911d-44f3-9e34-485792e38dee,William Walker,2021-06-27,340.81,Austria
+3b565744-34c9-4718-b524-d455d8e7f15b,Justin Fox,2021-01-18,211.41,Slovakia (Slovak Republic)
+341e10e5-887c-4c31-a132-6114ed599445,Kimberly Todd,2021-02-19,205.19,Saint Kitts and Nevis
+d9b0b7cb-8e4d-4789-be8b-366d8bbdb2eb,Nicole Chapman,2025-07-21,395.94,Equatorial Guinea
+6a0667b0-86fa-419b-bbfd-4ae07dc3b3a6,Mr. Bobby Thomas DVM,2021-09-05,485.48,Malawi
+d8716ccc-1f83-4d89-8268-71803ba3cd12,Tyler Hunt,2024-08-18,305.21,France
+71a7a1f0-d3f9-41cd-bfc1-a709916471f6,Michelle Oneill,2024-10-17,404.38,Cambodia
+ece47628-d5ac-48a5-83f7-caff6af97aee,Elizabeth Robinson,2024-07-09,230.96,Northern Mariana Islands
+f3b9438e-875d-45bc-997e-b779b0d3f5a2,Christian Neal,2021-03-27,285.92,Sao Tome and Principe
+90fddbbf-30ba-4523-964f-1c581ce98698,Ashley Miller,2020-04-18,307.54,British Indian Ocean Territory (Chagos Archipelago)
+03f22eb7-801c-45d1-abcb-c28952c8750c,Matthew Franklin,2024-10-16,160.15,Equatorial Guinea
+22331b64-0426-4220-8ab1-c5e5fdb44b7f,Jack King MD,2023-09-05,34.1,Liechtenstein
+c2bbf33f-ff80-4964-84a5-1904b6346e48,Theresa Escobar,2025-08-13,469.84,Colombia
+f950000e-8bad-42b0-bd74-003f5ee1336e,Adrian Benson,2021-08-29,346.86,Kiribati
+010da887-8eca-4df6-8282-ea49a97968ff,Micheal Jordan,2025-03-17,415.5,Uganda
+540d7204-1a73-4a51-b7b4-58c8d1f1a05d,Kristi Gonzalez,2022-02-14,237.58,Gibraltar
+f9367559-25ab-4ae5-93a8-90248592f4de,Jennifer Woodward,2024-09-11,297.04,Falkland Islands (Malvinas)
+de728da7-4b15-420b-8407-13b47eb31f00,Melissa Stephens,2020-02-08,255.65,Georgia
+e33f36e6-85f1-42c7-83a9-1e16a9b1365f,Julie Duncan,2021-12-16,91.28,Benin
+98a9a818-e018-49b8-a0da-83e74b4ab13a,Ronald Johnson Jr.,2024-08-14,237.33,India
+701d29d9-9cec-4d1d-9b9c-d8e23ac832f1,Carla Miller,2021-04-18,86.27,United Kingdom
+98d76cf4-1fca-4400-8bd2-5eb3252e3465,Anthony Taylor,2021-07-17,215.3,Thailand
+914aaaa1-503e-4a74-843b-3be3246be653,Mary Reese,2022-03-09,309.85,Poland
+8157f785-131b-400d-8db7-5a5c6f87b6c7,Elizabeth Miller,2020-09-25,382.36,Sierra Leone
+1e222aa5-443f-4401-83e6-3fa326794605,Nathan Mccullough,2022-11-26,365.22,Niger
+23e8959e-6438-4ca9-a0cd-0cba7329dacc,Jeremiah Tran,2022-10-07,432.78,Guam
+d54db499-b96a-48b6-8c81-8aa256e3314a,Carol Phelps,2024-10-21,267.66,Slovenia
+3adde2dd-d8d2-4884-977e-d860a2a962f6,Lauren Waller,2020-11-07,416.08,Ethiopia
+013d72d8-90e3-4bf3-83e6-ddb7ca9b0d1d,Alexander Henry,2020-08-15,182.31,Suriname
+4288d5f2-95b0-4438-8eea-788257fd9fbb,Michael Miller,2020-05-02,143.09,Cyprus
+b3fd02d9-dd51-4c22-8889-385097f53bb3,Shawn Thomas,2020-03-13,58.84,Maldives
+f1185656-95d9-41cb-b310-aa1a3f9347f3,Jessica Odonnell,2020-09-11,122.75,Maldives
+63b4ea3e-a2ab-41d6-a82e-5d7a84b96fdc,Benjamin Gallagher,2020-07-25,46.72,Slovakia (Slovak Republic)
+6565e850-7ba7-4f9f-b913-4386dd04c868,Eric Eaton,2023-09-03,302.87,Saudi Arabia
+360694b9-a729-4f99-b979-1c333a082000,Karen Phillips,2021-12-30,148.01,Sudan
+fb39f3cb-9447-47e3-bf7f-76d11e0f41b3,Joel Wilson,2022-11-11,90.57,Indonesia
+91561779-5850-43e4-bbd9-fda2d54e2c65,Judy Mendez,2020-02-12,256.58,Slovakia (Slovak Republic)
+53a3858f-ed87-4f11-a2d0-e81f47a7aa81,Tiffany Richardson,2020-12-04,155.17,Malta
+2ebdb0ca-ed8d-4a81-b0c0-0bb63a8e4ffc,Dawn Buckley,2020-06-30,455.56,Niger
+fc3ff496-e04e-4267-9634-5e39d4b8c948,Shawn Garcia,2022-10-12,94.24,New Caledonia
+be7da39f-b6c8-4309-b47d-986209c4afea,Anthony Welch,2024-07-01,43.45,Martinique
+7efc8403-8194-4fb7-a99a-b26e99286dde,Cheryl Kirby,2024-04-22,213.22,Czech Republic
+5aeace31-1908-42dc-a438-e08b7453461f,Brenda Evans,2022-06-26,183.99,Lesotho
+3f819e24-ced9-4df8-8960-3fee50523578,Kevin Jones,2022-04-29,357.01,Vietnam
+e08ec1e4-890e-4682-8b16-aec87e9dccc5,Brianna Mccall,2023-01-13,382.7,Cambodia
+839c6181-cb33-4fe7-b985-8b796374b9b2,Kelsey Simpson,2023-12-24,92.21,Denmark
+cf25cd28-2d6c-442a-bbed-042f2d0065c5,Tracey Nicholson,2020-12-07,274.55,Oman
+9a08f1a5-014d-4d6a-9083-c921667766b2,Courtney Moore,2023-04-10,239.15,Malawi
+022b21fe-73cc-446e-acbc-8d9d8a8b8589,Dominique Harrington,2020-07-26,122.89,Eritrea
+399e22b2-6114-4a58-a962-73b45412dd3f,Desiree Vazquez,2020-08-15,143.45,Greenland
+12fa3c03-22bf-4ac4-8fdf-079abf9b5592,Brad Cole,2023-03-11,134.61,Germany
+0d4db5e5-5da1-4f7c-b00d-9efb09e3700c,Antonio Ryan,2021-07-31,292.41,Ecuador
+a7331c93-5e4e-437c-87ed-c8bf0d257e36,Dustin Bryant,2020-06-27,76.61,Palestinian Territory
+c63b8e3f-b32f-4845-8a52-c5c2b256baa0,Richard Reynolds,2022-01-11,113.84,Mexico
+5d6fb0e9-363d-4243-92d4-02da6bede401,Megan Wells,2022-07-26,194.18,Niue
+bc39cf67-3147-4cce-9841-4ffe800ceed0,Tyler Wyatt,2023-02-13,318.98,Marshall Islands
+ad287fe1-0c0c-49f7-917a-b99f50c6d2c2,Corey Brandt,2023-10-07,71.49,Mali
+8eeed302-941f-4d40-8144-ca82e1c356f5,Michael Conley Jr.,2021-06-27,161.68,Saint Kitts and Nevis
+7aa66bb4-6dd8-4860-ae0d-f6b0f6cd8807,Terry Medina,2021-03-27,279.38,Anguilla
+e6313891-0bd5-4dca-adad-8cc16c2aa83f,Cathy Roy MD,2022-09-21,80.79,Azerbaijan
+34dbab42-7bae-43eb-ba4c-21b8bd0c7a40,Chris Young,2020-03-20,433.39,Singapore
+9399d486-adf9-4adf-9268-7941cb9f1168,Lonnie Lewis,2023-10-20,59.25,Iceland
+99df8e0b-78fb-4b9a-a741-2904a0dc1227,Michael Campbell,2020-02-09,138.01,Anguilla
+618eddf4-c427-4bb9-8b4a-3f9b7dc0011e,Lynn Garcia,2021-08-04,27.78,Malta
+aed293b3-fdeb-4723-9941-de75b3978e1b,Alexander Warren,2022-07-30,38.47,Zambia
+beff6c20-c2f0-47b0-803b-ed5868a3186f,Katherine Jenkins,2023-10-02,72.5,Pitcairn Islands
+13babd94-da06-465c-803f-ccfe8fa4776f,Keith Williams,2024-03-29,58.68,Philippines
+405fdc75-4d47-40fe-988b-9be35dcdc56b,Meagan Daniels,2020-05-12,394.24,Nigeria
+5aff3acd-8d65-494e-8d68-b8f06703a059,Amanda Walker,2020-06-10,165.22,Nepal
+594fad87-5259-4291-81c0-5a61b81ca610,William Ross,2020-08-08,41.38,Cocos (Keeling) Islands
+f57eac45-fb6c-4613-ac4c-d40fcf72588b,Joshua Williams,2023-03-08,63.13,United States Minor Outlying Islands
+c46eab70-380d-45a7-be8e-4516b462428c,Alexis Jones,2020-08-20,292.83,Bouvet Island (Bouvetoya)
+dbc20bd5-2c68-45a9-a9ef-04fdad82edf5,Brian Farley,2021-01-24,122.59,Syrian Arab Republic
+3874a215-e95c-46fd-b841-9ba41addcdf0,Anthony Baker,2025-06-11,420.86,Niue
+6b81f10a-38c7-4742-8e4b-42b8695cf66d,Megan Rivers,2023-01-15,405.52,India
+8aa588a1-b3b5-44ff-b1b9-6a5adf3236fb,Holly Soto,2025-04-28,351.35,Azerbaijan
+4cc6551f-d466-410c-be42-659dec666b03,Ronald Mckenzie,2021-05-12,334.43,San Marino
+87246b26-adce-4cd3-b4fd-c0f1ce88da92,Michael Avery,2021-08-19,498.99,Niue
+2bb77c4b-6b42-4cec-9ce4-6f9ce4d9cbc7,Sheila Reynolds,2024-05-09,83.3,Jamaica
+0298dc72-5643-4db0-ae50-3367773472c1,Christopher Munoz,2021-01-07,24.21,Netherlands Antilles
+af173321-fb18-47ee-9536-deff573caf66,Gregory Bates,2025-05-16,152.91,Suriname
+ada30fa2-75b4-4f77-ac50-98029401e1bc,Shane Johnson,2020-02-10,162.38,Latvia
+c4a6f222-e86b-48ab-8450-0b58c907cb63,Shannon Cole,2020-01-01,485.64,Kiribati
+992c6727-afe8-4e9a-ab45-1fffa4b87646,Lindsey Carroll,2021-09-26,400.34,Czech Republic
+da06731b-cd31-4a31-8ef1-70a5d3158171,Shawn Hamilton,2022-06-15,331.0,Poland
+a1612072-db26-4107-a19b-64076fb081c5,Frank Cherry,2024-12-13,364.76,Samoa
+ab9182a7-de52-4cb0-bd37-4a8c83372a68,Allison Sanders,2023-08-21,483.15,New Zealand
+67b9b5e8-6248-4746-9a2d-b52fbe55b605,Jose Crosby,2023-03-21,179.97,Dominican Republic
+1070e645-7549-4d8d-a149-3e373d59dba9,Laura Lewis,2025-06-19,53.22,Cuba
+865e3da5-9584-4697-aea3-26dddefde93f,Cassandra Valencia,2021-04-10,412.72,Montenegro
+242920b1-5adc-468d-9090-86f91a602a85,William Hobbs,2024-09-13,268.74,Canada
+161fb168-7f6f-4792-a807-ea86f35b85e8,Jasmine Martinez,2022-09-18,20.76,Nigeria
+38584122-cf2a-42f4-b893-fd40d824f389,Nancy Scott,2025-03-25,170.79,Norway
+3bf46d03-3643-4186-84aa-af6b1722b876,Margaret Lewis,2023-05-16,360.53,Saint Barthelemy
+dcde00ca-8d03-4dc8-803e-324969f6969d,Debra Richard,2020-01-05,75.11,Mauritius
+8b2a9ec4-e21a-498e-a1e4-b4ea6a1607f6,Joshua Rodriguez,2021-09-14,426.47,Saudi Arabia
+7e412d12-a0e4-43d1-b73c-d01b9fdff118,Cynthia Mack,2020-01-12,239.0,Tonga
+4bdac7d9-dace-43a8-80e7-c54ac6b8024d,William Sims,2023-10-01,183.15,Antarctica (the territory South of 60 deg S)
+402a07fd-eac3-4157-8d3a-207ecad13827,Ethan Contreras,2023-08-08,237.73,Jamaica
+c5676229-ebe6-48f2-bb3b-f787b591f2c9,Tina Williams,2025-01-19,11.34,Romania
+825d6df9-3117-477e-b488-b93657601cb4,James Moore,2021-03-25,340.44,Lithuania
+d1363ed0-7aad-444a-a57f-e41466d11aeb,Angela Harrison,2022-07-18,437.25,United Kingdom
+43b929a9-075d-4a88-8d10-a4ba8dc61960,Anna Phillips,2020-09-10,38.69,Timor-Leste
+24b50aab-3950-4b36-a077-a2ffa1876c29,Daniel Jimenez,2022-11-23,482.2,Lebanon
+1baa688a-f3f3-4e46-9ab0-8ba31d5016aa,Mitchell Barnes,2022-03-26,320.5,Nauru
+1c973b30-5e2f-4c47-9c39-07acafe2ff73,Christine Chang,2023-11-20,201.64,Morocco
+4b6ba291-ff67-4528-9a6e-e1e4fef81b92,Alex Taylor,2022-04-27,141.2,Slovakia (Slovak Republic)
+2c8f79c9-65cf-4943-a438-499596a6f036,Sheila Holloway,2021-02-14,184.81,Hong Kong
+85cae97e-6e9f-47d6-8930-3694d37b35b7,Mark Harris,2024-02-09,301.01,Montserrat
+51caa2bf-c3be-463e-a602-5806810b5647,Emily Robinson,2020-10-30,82.7,United Arab Emirates
+ba7e7e7d-a011-4be6-8a6e-08f25a139124,Marissa Gonzalez,2023-06-19,407.37,Dominican Republic
+679bc5fe-4cae-45a7-97b2-5f48a2226eb5,Angela Lewis,2023-09-02,402.13,Guadeloupe
+768e8e21-63c9-4631-9d4b-033bae206262,Alan Clark,2020-11-27,200.73,Uganda
+61e5935d-6389-4061-b6f4-2e374dca2e98,Dustin Butler,2025-07-24,65.44,Bulgaria
+a2f3896c-864c-4711-b4bd-080153627933,Natalie Ortiz,2022-12-12,210.57,Slovakia (Slovak Republic)
+28e5e296-211f-4802-a470-f15688b34ec3,Amber Watkins,2025-05-27,224.69,Korea
+1596edf9-3744-4b31-8170-605e16803536,Alexis Oconnor,2020-10-15,370.97,Heard Island and McDonald Islands
+f0d524f9-802e-4ea1-a835-16743d0115f0,Alexander Byrd,2021-09-02,22.13,Burundi
+3bf77dc0-db79-4764-b5f3-4049046f3e5d,Theresa Woods,2022-12-21,150.71,Pitcairn Islands
+fff12923-315f-4cd7-ab7a-009b335097e2,Jason Parker,2021-11-08,338.45,Seychelles
+647bf5d9-a0de-4ae1-b4c3-2f9d531741ae,Michael Freeman,2023-11-01,66.49,Iceland
+12ccbd54-32e6-49ba-95d8-83f95c75bc9d,Mrs. Allison Williams,2022-03-11,252.45,Saint Pierre and Miquelon
+9d0a5c3b-5f47-41b3-a8ef-43e39620ec14,Adrian Evans,2021-10-18,26.46,Portugal
+88aa1e90-4ba2-4ebd-9c2f-3413d4c6eba3,Jeffrey Hartman,2022-04-23,473.0,Dominica
+e0446360-4880-4ad1-822b-c0b214b7e86a,Adam Walker,2020-12-14,435.5,Brunei Darussalam
+aa87588c-3caa-46da-9c39-f53e4902e65c,Kyle Hernandez,2022-02-11,244.28,Montenegro
+1889e66a-ffbb-413b-abf7-b548c279d413,Paul Jones,2023-09-14,290.48,Rwanda
+c66df289-bda7-49cc-a714-ebf6c75f0344,Stephen Buchanan,2020-05-05,141.95,Switzerland
+3cd1545f-cf7b-41e8-8aee-3fa977b826ce,Mark Oconnor,2025-03-13,324.69,Ukraine
+7fb39695-1025-4f62-b8d5-000df2897770,Ruth Michael,2024-12-27,173.93,Yemen
+b2235bd1-8504-4df2-b039-56e89f89dbb8,Richard Wheeler,2023-10-08,33.16,Bolivia
+7b737476-0a73-47ca-b435-8ef249738fee,Andrea Thompson,2021-09-30,445.68,Finland
+2e6f4ad9-ea37-4fa2-814e-fa3ae554a23f,Amanda Osborn,2021-02-03,451.2,Jordan
+cba96659-a674-4f50-a3a9-d85ad44789d3,Bobby Villarreal,2023-10-07,411.76,Sao Tome and Principe
+ccba60a0-11e8-4ced-988b-94a957bdb30e,Lori Smith,2021-10-17,224.08,Tunisia
+b01e47c2-970d-44c8-aca7-66cd80683723,Julie King,2020-12-22,490.43,United States Minor Outlying Islands
+05cfa644-8d97-4f2e-8291-8c1c65606c6d,Randy Cox,2022-08-10,96.67,Lebanon
+3b62998d-116d-43dc-afe4-07816250c6c3,Alicia Leon,2020-06-24,218.45,Lithuania
+d1324308-03d0-4933-a6b3-23471ec1ab41,Michelle Adkins,2023-12-02,443.27,Tuvalu
+2a6c878c-a047-4c26-ab6b-c78133f1ff1d,David Maldonado,2020-09-21,197.66,Iran
+cde2c104-595c-498b-b9dd-87885174aa1a,Jared Barber,2023-03-16,144.8,Jordan
+9d06f896-9907-4962-8f05-ce66f270f884,Ricardo Thomas,2020-02-15,386.98,Algeria
+64abe407-46e4-4c1f-a39b-96ab023359e0,Dana Clark,2024-12-01,410.6,Trinidad and Tobago
+35d89c12-0cc8-4c6a-b8f4-3e3e645d2093,Keith Dodson,2022-05-01,319.56,French Polynesia
+2680faa3-d3f6-45eb-be87-0b47e9d216cd,Russell Nguyen,2020-08-22,468.56,Cameroon
+39b5dcaf-7e08-45bf-8aea-c0ae5bb9a607,Caroline Hall,2024-01-02,342.89,Luxembourg
+3413bc04-8f65-42f1-a39a-7262e4c4a43c,Michael Hill,2023-08-07,226.54,United Arab Emirates
+441da096-f2a6-4cf6-a5c6-506af8cfd23b,Monica Cole,2020-10-10,254.93,Bulgaria
+0bc700ea-fe10-4e1a-9c81-00939de84c67,David Porter,2022-07-29,442.17,Sweden
+ec018a1b-59dc-438a-bde4-55a6d944f4c4,April Parsons,2021-04-17,89.09,Gambia
+3b05ab37-b76e-4a94-9162-2ac7a366a60c,Joshua Martinez,2021-05-09,320.63,France
+46768812-b7f4-41fb-a4fa-8500574c17e5,Brent Daniel,2020-06-25,31.02,Saint Kitts and Nevis
+2a5089c0-f4d1-4406-865f-3398685716b6,Debra Arias,2022-08-07,306.98,Russian Federation
+6bdb3b06-19ab-4c19-8e0e-b6320879434c,Katherine Wagner,2020-03-11,413.07,Western Sahara
+4fa30fb6-9d9b-478b-b29d-243fd4b03f2d,Mary Leonard,2023-12-26,341.38,Israel
+a04b4a9c-5414-4211-b85f-c69c15b534a5,Erin West,2025-08-24,320.59,Saint Barthelemy
+2736144a-1975-4d44-9303-8417c8930e91,Cassandra Rodriguez,2021-10-09,222.17,Ireland
+c0cd138c-e72d-48aa-b66d-d81addca0fd2,Marcus Love,2023-03-27,471.1,Bulgaria
+04166988-d956-448e-9c88-b3897f9c4520,Justin Perez,2025-08-22,391.66,Netherlands Antilles
+d37c57e7-9cd1-4f8d-bb11-d289fa6ee0ac,Becky Taylor DVM,2023-02-19,152.26,Austria
+f8bdef5e-59d0-420d-ba0e-d46dbfa161b6,Sergio Lynch,2021-12-11,248.04,Cook Islands
+c409ac27-1660-4c52-9b2f-762d19bc9dcb,Jorge Cox,2023-08-02,199.87,Guinea-Bissau
+47f7fa54-6a44-40ea-a888-d076642b69e8,Michael Fox,2024-12-14,464.22,Turkey
+46fc369c-201a-4dcf-8f40-7125005a492b,Justin Short,2023-12-28,440.51,Bolivia
+5c414c01-f2a8-4ffb-b28d-1d956b2c021b,Ronald Perry,2025-06-20,210.04,Burkina Faso
+a094fe22-22a8-4e1f-b458-59d1f6e01d63,Kyle Adams,2023-02-18,93.02,Australia
+bd7bb6c0-10ad-41e4-939b-cfd76357f2e2,Mark Brewer,2021-08-12,36.04,Isle of Man
+02eada65-9d8b-42fb-976f-3352a5449d5e,Richard Schmidt,2022-06-12,93.2,Haiti
+294e85f9-2f55-4c4d-ac70-39039e3dea74,Adam Irwin,2022-08-26,356.23,Ethiopia
+77cd61a5-afb2-4344-b7b4-a7a3ca35433b,Amy Frost,2021-12-04,253.98,Greenland
+7065dac4-f663-4412-a5bb-1aaa9581ce4e,Michael Berry,2024-09-22,430.65,Tonga
+c158bf66-f159-4c6c-8031-0f7da886d9e8,Brandi Gonzalez,2024-02-08,481.94,French Southern Territories
+46bde412-3fc5-4f4c-9a64-7c13eac44d12,William Gilbert,2021-08-19,56.86,Angola
+81f97769-78b6-41dd-b954-cc9fe93fcbb8,Samuel Wilkinson,2021-02-25,276.7,El Salvador
+012f01fe-eb50-4cb8-a023-4e0f58f7f587,Crystal Nguyen,2023-09-12,241.14,Monaco
+48326fc6-1992-48b6-95ea-a027fee4386a,Brandon Baker,2025-01-22,489.96,Cape Verde
+14aa0cb0-ca89-429e-a00b-501eebb83e12,Leah Castillo,2024-07-02,165.23,Georgia
+e4473d4b-4816-46a2-ad0a-0c4dcabe2b0b,Nathan Brown,2024-08-08,499.96,United States of America
+3ec9d7c6-2c4d-45f8-8869-a5fbdd5a0fab,Terri Harrison,2024-09-16,210.08,Belize
+faaa8eb0-7e39-4e18-94f3-aaff6007cdab,Isabel Carpenter,2022-03-10,184.28,Ethiopia
+e2cdb463-a272-4f3e-85a9-8333c3f8bdaa,Joshua Smith,2024-06-14,470.84,Zambia
+b699619b-19ed-4e7a-a1b3-63b3b819d11d,Jacqueline Porter,2020-05-08,129.74,Belarus
+a39064cf-a62d-44b8-bc47-5859b480a0e7,Drew Smith,2024-04-26,137.28,Tokelau
+905574d0-ad3e-449c-948b-1ee979106397,Michael Brown,2022-10-21,370.8,Egypt
+b1f16b2c-8492-427e-94cd-5787471597a7,Susan Moore,2023-04-11,337.55,Congo
+647f48b3-6b18-499d-8be9-efef5c4b1f83,Sabrina Deleon,2025-06-02,54.82,Honduras
+24af537b-0663-44a4-bddd-8096a9e22166,Christina Harris,2020-10-08,59.27,Guatemala
+e9bd8b77-9b9b-4875-8c9b-e8e2a2367f73,Tiffany Mann,2021-02-25,243.57,Haiti
+1807e289-9d6c-447a-be20-c1adad57f349,Brooke Martin,2020-12-21,396.24,French Polynesia
+33a785ab-1109-4c4a-9ccf-f50cda301493,Michelle Lamb,2023-04-20,306.66,Barbados
+6332d59a-ecab-4b98-b3ae-db438a6d03bd,Jennifer Myers,2022-04-14,268.55,Isle of Man
+cd5c7f28-9881-4d0a-a06b-cea1cf6ddb79,David Nash,2020-08-17,101.06,Mauritius
+c1fa9938-a539-4411-96af-8c57f67ce10e,Robert Hodges,2023-06-02,122.77,Papua New Guinea
+af8e5633-ee86-4653-8f1a-693f1373182c,Dawn Lopez,2023-02-19,175.1,Belize
+641c6718-96da-479f-884b-33a719443c60,Mr. Alan Proctor,2022-06-06,353.81,Guam
+266ee898-c752-4227-aa58-6394e2c6a471,Travis Lane,2022-04-11,60.03,Denmark
+352f86c3-fbb9-4d13-9c88-b8805615a4ac,Ricardo Rangel,2020-10-08,86.46,Liechtenstein
+e4c41204-abcc-494e-b1c2-a4d7e54cfdfa,Theresa Perez,2025-02-03,471.79,Chile
+5ba64a30-c8dc-44dd-8b80-9123d801b252,Joann Price,2022-10-30,377.17,Bahrain
+3908d9f4-3fa0-4d01-a19b-7cb8a7d7d5a8,Larry Rodriguez,2024-12-15,229.64,Reunion
+97fbc720-38fa-42d7-9f8d-1dfa1c20a4e8,Audrey Dawson,2020-09-03,142.07,Bouvet Island (Bouvetoya)
+98cf1095-3015-4c99-a78c-96a8256f61e9,Joseph Green,2021-05-04,274.78,San Marino
+28cddebe-331d-4b2c-9bbb-a30551980ed4,Janet King,2023-07-02,346.63,Lebanon
+54d02d48-e9b2-4536-8da2-06c916faeb72,Carl Bryant,2023-10-28,71.96,Guam
+e2033877-58d3-4c8b-a020-e46cd6917672,Wesley Williams,2022-12-29,377.71,Bouvet Island (Bouvetoya)
+21abbceb-a5ef-47f6-81d4-8de8a713d47e,Alan Miller,2024-11-22,426.03,Andorra
+dfbf439c-4d8f-4a24-b026-5fe424bff7e6,Kyle Martin DDS,2025-03-15,299.99,South Georgia and the South Sandwich Islands
+4b03bc18-2ca2-40fd-971d-6ef45600884a,Andrew Lawson,2023-07-13,433.67,Liechtenstein
+b02ff233-a88d-4cfc-a1fa-981a7b53cd1f,Jamie Graham,2023-06-11,423.59,Israel
+cdc50256-f617-4f8a-a3fb-1014dfae4a67,Jennifer Armstrong,2024-11-02,56.83,Tonga
+f34c685b-fa63-4f71-ba86-b2412d9dd4fc,Kristina Curtis,2022-06-10,65.23,Guatemala
+4cf083ad-d16d-493d-b8f7-9ba619e13fd1,Amy Peterson,2024-01-06,53.72,Grenada
+b52ec185-6933-40f4-9699-366c15ac21e7,Perry Pruitt,2020-03-25,320.3,Cyprus
+0afe9d55-d557-4c33-b65d-cba411fbbdfe,Erin Wood,2021-06-03,448.82,South Georgia and the South Sandwich Islands
+f2258295-61ae-49d5-84bd-0c19ce037045,David Roy,2022-05-30,38.44,Ecuador
+5f69f7c8-8d05-464f-ad7e-67b321dc320f,Kenneth Tucker,2025-08-06,122.58,United States of America
+dedefbda-adb0-47c4-abe8-460326e1e845,Rebecca Black,2020-10-10,93.95,Sierra Leone
+ccea6be9-b204-4746-b837-c92cffd12a28,Kenneth Reynolds,2024-04-08,332.36,Mongolia
+f734d29a-2731-4d97-b255-d42cc736fe61,Kimberly Lynch,2021-10-19,171.42,Ireland
+c5e06bb1-beba-4ee1-9d04-2f186ac8f145,Jason Berry,2025-02-28,428.38,Liberia
+7a9236af-69a2-489e-8db9-07429f928cb3,Mark Griffin,2021-07-19,368.43,Saint Vincent and the Grenadines
+4acd98cf-6197-4234-b465-88a134ca04e8,Benjamin Sullivan,2023-03-06,372.76,Isle of Man
+dcd9f6c9-27c8-4ddf-ade5-d6efb944a481,Matthew Fleming,2021-07-11,187.85,Saint Lucia
+ff5de067-ef4f-4feb-b5e5-c9f40f6bc6c8,Thomas Tran,2022-03-06,279.01,Nepal
+2306365f-f304-42f5-8d34-fcfc7c78f7b8,Scott Williams,2023-07-25,276.51,Sri Lanka
+32d0d10e-2f25-430f-a241-efd00072daa9,Kelly Lane,2024-03-05,317.58,Tokelau
+4114b013-b436-4369-acb1-cce2f0503246,Erica Burke,2025-04-09,361.69,Belarus
+3c5fd2da-a81f-4b0d-9157-a1f06f04213d,Austin Anderson,2021-11-05,491.48,North Macedonia
+ccd04e50-d730-4b18-b6d0-faf433d1ade7,Amber Wilson,2021-12-01,229.56,El Salvador
+ff944c9a-7f9d-4af9-b4e7-9740f4be7302,Benjamin Sellers,2020-02-19,182.9,Benin
+89a42484-62c4-4316-bfc7-629fccdd1521,Austin Greene,2025-07-29,383.61,Yemen
+5d7aa0d6-9a30-4c66-b1d7-4257075ff773,Jessica Johnson,2024-10-21,187.48,Belarus
+873f814d-ecb5-4361-bdad-69d7a9186a86,Kimberly Cruz,2021-08-08,49.86,Colombia
+a0c3c3fa-50b9-4ab6-a371-3ef0e7807629,Andrew Norton,2021-01-04,473.7,Yemen
+30ba3312-2a7b-4699-af7e-435b1789aa93,James Robinson,2022-06-18,346.05,Lithuania
+3de9b481-a9d5-4045-9e9a-02e8efe94cf6,Erica Lopez,2025-07-08,402.98,Afghanistan
+e42abb71-3ee4-41af-be5a-b5ce5bbfafc8,James Hernandez,2023-01-10,71.62,Libyan Arab Jamahiriya
+92f1c0c9-64b0-4d1e-84f1-d95d7d1e3fd3,Denise Cohen,2022-08-31,111.83,Germany
+a4bc3b96-b24a-4495-a732-41f211bf6772,Isaac Gray,2022-11-07,76.04,Martinique
+f78002bb-35d8-4f9d-9d2f-c779108c7a7d,Kim Parker,2021-11-16,496.19,Vietnam
+05876076-16b8-453a-bbc0-56f8e2ba6d27,Anthony Watkins,2023-02-13,190.58,Montserrat
+c7113f2f-0ecc-40f7-81c1-b6aac005bd67,Todd Martinez,2020-10-20,162.14,Morocco
+ec292240-4b08-42a8-9dd2-be6530a1761f,Jimmy Spence,2024-04-13,257.84,Jordan
+44f0596c-46da-4a62-ad5e-b7ce772f8cd0,Joseph Thomas,2023-08-03,391.0,El Salvador
+4896d92b-531b-43ab-8e1f-7ffc24a2e31a,Jim Martinez,2022-03-29,142.32,Singapore
+2c05eaaa-4aa6-49e5-b91d-babb56bf2776,Steven James,2020-04-25,310.34,Macao
+7f178522-ee51-4ea1-90d3-9456d5b5b514,Monica Garza,2025-01-07,382.99,Mauritania
+cd85f715-c697-44ea-a911-f36e6f3b3b12,Jason Johnson,2021-07-07,362.17,Georgia
+9b1e166e-5180-46f0-a3ce-12796a7a3442,Sean Reed,2024-09-21,64.17,Thailand
+9bf6d89c-f506-4b95-88c5-0c3930c7d1d2,Paul Rodriguez,2024-10-14,393.58,Togo
+45ca9bff-4773-4428-8a9a-22502b3af77e,Melanie Fisher,2020-01-25,105.68,Faroe Islands
+63f1fc1e-aa99-4ac0-9d1d-bdd04f42d6e4,Kenneth Ruiz,2023-03-28,274.05,Ghana
+a82d9988-0a39-43b1-85bc-4d006e1476b9,Dawn Long,2024-07-28,131.15,United States Minor Outlying Islands
+397ddc7f-93ed-4161-8ee2-2065679844e5,Eric Martinez,2021-12-19,447.46,Guam
+a8b1eaa1-11f6-4297-9934-c252d014ff0f,Kelsey Jordan,2020-02-27,240.39,Mauritius
+0619e4dd-03bf-4b55-8845-2feb6813214b,Amy Gibson,2023-12-03,92.73,Barbados
+2d3938f2-ebfb-4ffd-ae8d-955e62f7e5db,Stephen Long,2022-03-31,244.6,India
+9ba28735-38a0-48c7-95aa-b43803a5eb42,Troy Carlson,2020-08-14,414.17,Colombia
+1196de21-2b13-431f-9b7a-bdcf217731dc,Daniel Taylor,2024-09-11,487.85,Ghana
+777559b1-966e-4182-ad02-4db065faae72,Eddie Delgado,2023-06-08,212.46,Greenland
+a4714a37-b5ab-4477-b8d0-0262a98b48df,Edwin Morgan,2023-07-07,183.58,Denmark
+644b89b5-4693-41ef-8479-76aa43afeae1,Gina Smith,2024-03-20,359.76,Martinique
+6b811d4c-04c2-4bb8-85d0-c7bfda084162,Wayne Parker,2023-08-23,459.62,Angola
+3e6b1edb-7d50-4031-bdde-f7ffe35f2b7a,Tara Stewart,2024-11-07,230.36,Macao
+f52cfa8d-95a1-4ef5-86f8-3b344f6eadce,Holly Banks,2023-04-10,16.68,Portugal
+c963893e-c286-4462-8ba1-eb66f10b5b48,Stephen Larson,2023-07-31,317.73,Northern Mariana Islands
+5a3e72da-44a3-4245-919f-f5c2d1165a6f,Robert Chavez,2024-06-14,99.09,Sao Tome and Principe
+df426591-72d8-4a38-8099-9f4b646d446c,Christopher Cantrell,2024-03-24,68.09,Guinea
+accce945-8a71-4f62-910e-95475982a9e9,Donald Mcgee,2020-01-17,17.75,Anguilla
+394e0644-4a1f-4d29-81e5-fb6961338564,Melissa Hunter,2023-05-19,426.18,Georgia
+1e0a3f12-d723-47df-a3c8-decc58d895de,Jennifer Dean,2024-02-23,34.48,Papua New Guinea
+e94ac2b4-00db-48d6-99e5-589778187c7b,Larry Jones,2023-04-16,22.21,Iran
+4f6ebc3c-78f2-4073-825e-4456728204e2,Dustin Callahan,2024-10-09,152.09,Turkmenistan
+30457cf6-fe79-4495-b23c-e21b330c627d,Daniel Francis,2022-04-16,132.83,Slovakia (Slovak Republic)
+8e37d464-b083-43ae-a4ba-4699b065782f,Daniel Reid,2023-10-01,363.7,Egypt
+d377c9d7-d5dd-42a6-92cf-83535dc6a46b,Felicia Boyd,2025-06-21,424.76,Lithuania
+f4702626-f4ad-43e2-8482-aec8df884f0b,David Nicholson,2023-03-03,184.06,Iraq
+b1c57bba-2a40-4ec5-b9ed-6f1a58fb43e7,Brianna Ramos,2020-06-16,418.34,Christmas Island
+7428e847-643a-4896-aea8-015d404162bb,James Mcpherson,2020-11-20,440.83,Brunei Darussalam
+cc597c57-4c60-403b-914e-506fc9a9be40,Laura Mcdonald,2023-08-15,96.76,Sri Lanka
+3819a88a-77d8-4642-b646-848ab6d1a6d3,Chad Perry,2023-08-15,133.43,Serbia
+72bcde42-0f32-4f37-ba77-a59623ae3a7e,Frank Young,2020-11-05,33.35,Montserrat
+56b5513e-898d-4f4d-a5d4-d80bfe183333,Joel Miller,2025-06-21,173.12,Romania
+f9884b68-c1ba-4dd5-9403-bc21df1713ac,Mary Hammond,2024-09-19,203.56,Saudi Arabia
+6e4ec69b-8e35-4c82-8266-f8ad13080b2b,Melissa Hull,2020-04-28,69.22,Paraguay
+50a79ee6-e01a-4c22-8ede-b5b77974a20c,Robert Johnson,2021-02-08,475.65,Andorra
+d46916f1-41a2-43d6-a55f-a94e7519b04c,Logan Austin,2021-07-14,64.95,Philippines
+d15627ff-755f-4f23-bcd9-1484a9db5a77,Tyler Newman,2021-03-08,115.26,Palestinian Territory
+974a1ea6-5791-49dd-a5d9-3f1829a70ae3,Alexis Rodriguez,2023-07-29,448.45,Bolivia
+53f77c6d-92fd-4baf-9f9d-b4b1c0bb4023,Robert Brown,2022-06-11,263.58,Philippines
+64bc5493-fac4-437b-b90d-6f3fc6db1693,Philip Davis,2021-09-07,320.7,Grenada
+5d624d5e-2a4e-442c-840d-7e88c3d469e5,Katherine Landry,2024-11-10,441.08,Niger
+42023c12-df4b-42b8-90f9-4c673aac34dd,Patrick Fletcher,2021-07-06,377.69,Japan
+8004d1f7-23a8-4598-aa33-10d43ec418a7,Lisa Stewart,2022-11-10,269.53,San Marino
+323ec02e-7e76-4391-82af-8ee8aeedcadf,William Ward,2023-02-25,207.52,Sri Lanka
+7972e5aa-f292-475b-b4bb-cdafef7425bd,Chris Griffin,2025-08-07,203.24,Poland
+3bab1fda-3980-4417-8ba5-fe1f13b83976,Angela Mclaughlin,2022-11-27,405.51,Slovenia
+0cffda24-0b58-458f-ba2e-1a7b6f95aea0,Peter Ruiz,2025-03-14,466.06,Jordan
+b3db9d25-ab39-4732-9b64-68b4c59b5523,Julie Greene,2024-01-16,25.17,Equatorial Guinea
+0d369141-7abf-4200-869b-0732c27ef6c6,Kyle Hall,2020-05-02,347.17,Wallis and Futuna
+995b111c-81fe-490b-990b-0ff19aac6301,Monica Thompson,2024-11-26,29.08,Tajikistan
+594b314a-7d4a-4bf9-85c6-356e55049f90,Susan Sloan,2020-07-05,43.72,Ukraine
+0bbf01de-067f-4d61-a780-a6a8348ff1b4,Manuel Callahan MD,2024-02-18,367.6,Burkina Faso
+52e96968-b1b3-4a0a-9df1-d383bb60d157,Timothy Jones,2020-02-14,28.12,Timor-Leste
+11cefa78-fe6d-45ee-a501-8366ae47b101,Kari Adams,2023-11-23,108.84,Georgia
+0c43a440-e193-49de-a52c-907db0203e0b,John Rich,2023-01-30,181.96,Reunion
+7067ccfb-1ccc-4c6e-86e3-3dc7007b8608,Joseph Pollard,2021-05-01,97.79,British Virgin Islands
+4e5d09ec-c5b3-4e2b-9366-77dcb6a2085a,Tamara Robinson,2025-04-08,488.56,Chad
+22462b58-910f-42d2-a020-ba91b7749e8e,David Lawrence,2020-11-29,209.12,Luxembourg
+b2c68158-9a33-4688-bfa1-89c8c373ea1e,Dylan Kennedy,2025-06-15,183.11,Mauritania
+a72e3a69-0a05-424c-87de-c2cef2e18d6a,Steven Thomas,2025-03-12,203.51,Korea
+e64f853e-6d4a-46f8-a4f0-6fe887126dd1,Nicholas Morgan,2023-02-01,419.68,Palau
+ef6d2dc5-bc45-490e-9f95-3d1138783b71,Jared Ellis,2021-12-05,217.62,Egypt
+9bb03d30-4408-49e3-898b-16ee1f8544ef,Cindy Sanchez,2024-03-11,114.68,Russian Federation
+d9319873-0645-459f-bccb-7d4706e8b864,Carlos Williams,2022-10-20,20.95,Trinidad and Tobago
+3f266fc2-8926-4695-9171-f83f49a8c564,Roberto Collins,2023-08-31,109.43,Honduras
+c0c2c376-4ad9-4b3d-af72-2b1132044585,Alan Bartlett,2022-12-25,424.71,Nigeria
+eb38cae3-ff55-462b-8a5d-fa71fe08d0e8,Julia Shepherd,2020-12-08,168.15,Cape Verde
+074b91e3-f8ea-45c6-96d4-a2ebd3898891,Patrick Singleton,2025-08-25,347.67,Romania
+a4b50300-1964-4116-9b3b-d59c654260ca,Joseph Butler,2020-08-18,432.36,Algeria
+aa335405-3f4f-41fe-8cbb-95a267373311,Samantha Woods,2025-04-06,142.72,Dominica
+d00b79ec-7825-4983-86f8-418fd3d9d1fa,Tyler Pace,2020-12-09,363.81,Lesotho
+3707050e-55cd-4d82-b45e-9a692285018f,Caitlin Johnson,2025-02-15,418.71,French Polynesia
+806ec05f-d2a6-46f4-b313-fb98226a1e9e,Erin Stafford,2021-11-17,187.4,British Indian Ocean Territory (Chagos Archipelago)
+3ca63112-05ee-42df-927e-a6f215c5d215,Abigail Riley,2025-04-12,358.79,Cuba
+d4ac4f8c-8e9a-4124-8331-dea879a21404,Bruce Bonilla,2020-07-21,419.82,Netherlands Antilles
+91559e5e-bdee-4b17-a000-6d9ff5285d5f,William Johnson,2021-11-12,88.4,Cook Islands
+80b968ce-2532-44dd-a353-5a00fb043bf6,John Brady,2021-10-05,486.25,Netherlands Antilles
+c903fa4d-eb66-4e1b-b2dd-2a133d0416ea,Terry Flowers,2024-09-25,377.43,Sierra Leone
+24f5d52a-9b80-4b9a-b829-98675b96ccc7,Gabriel Frey,2021-08-10,76.76,Cuba
+8a65992e-b86d-4fc3-937d-75cad4c678ee,Jason Kelley,2021-08-27,255.17,Gabon
+92958fdd-3c8a-44a6-a709-10ea782c5921,Denise Rogers,2020-12-24,414.84,Oman
+ee4e3e82-0ef0-4473-8c71-40b7e5c00c4f,Terri Thompson,2024-07-29,302.93,China
+e8d2d8b3-d7a6-4c1c-9a77-270cacb77beb,Colleen Randolph,2020-07-10,179.22,Dominica
+5f77791e-6eae-455d-9c07-82d3231aad12,Robin Robinson,2021-12-12,185.51,Sierra Leone
+c1c1252a-a545-482a-ad52-573290b30dd4,Christopher Perez,2024-08-05,238.54,Guyana
+2aca6048-e865-48cd-8a28-804725c43e67,Andrea Taylor,2021-10-24,59.82,Papua New Guinea
+85d20caa-197e-40a5-a76b-b99b2ae26fa6,Curtis Mckinney,2023-05-08,50.5,Tanzania
+ddfb6599-32f3-432b-b431-3e9e94f4085d,Mark Flores,2021-12-09,118.26,Saint Pierre and Miquelon
+f7c17a41-e1b7-44d4-bf9d-8773693e2fe4,Daniel Olsen,2020-09-17,388.82,Paraguay
+fb09ade2-f710-431e-a3f5-3cc48b089436,David Cabrera,2020-07-20,369.72,Antigua and Barbuda
+8f81d440-1d1e-4cc4-b4a4-a77ef15a2ea2,John Bush,2020-02-13,304.86,Turkmenistan
+991b61e2-b534-4321-95e8-21beb3a4afd1,William Jacobson,2021-07-16,102.98,Afghanistan
+98cfa1cd-b280-4027-8fad-68cdadb8c58b,Amy Ballard,2024-02-07,203.72,Tokelau
+3ae220a2-539e-4110-b73b-f2ad1978ea63,William Williams,2020-12-31,352.26,Grenada
+9e539d7c-7f79-40cb-b5d3-e80e0e1b85bd,Alyssa Holland,2020-10-23,95.97,Greenland
+8894eca0-6659-457d-a58a-01e7b150ceb5,Olivia Griffin,2025-01-30,171.49,Greece
+9e4b6099-99a9-468e-b444-5d6a8301ca6b,Brian Fisher,2020-01-18,314.07,British Virgin Islands
+188a4480-8736-4c08-b857-de4eb452ba0b,Elizabeth Reeves,2022-05-13,184.07,Holy See (Vatican City State)
+fbaf588d-a0e0-4452-ae04-542f6ed9c63f,Lacey Gray,2020-11-16,307.1,Montserrat
+2cbcc5d5-1480-4df8-89a0-1d57ff170117,Erika Young,2022-01-13,472.6,Zambia
+92b7eb0f-6860-4c16-b2ab-ea52492462ab,Jennifer Miles,2020-06-18,417.05,Guam
+855e7c45-cb7b-4ae0-9f67-4f5df7191164,Austin Bradley,2025-08-27,485.5,Brazil
+659702e7-f018-4769-a4af-72bbf88b9e35,Stephen Wright DDS,2021-12-25,286.08,Mali
+9763175e-a9e4-4535-ab17-2a9684c21900,Jennifer Turner,2025-06-29,91.0,Northern Mariana Islands
+e794c045-8176-4ada-8223-21c167563eb2,Barbara Bishop,2025-05-25,74.48,Norway
+5f877fad-888f-4050-acf9-d073502cb708,Andrew Shepard,2023-09-06,33.78,Georgia
+b7804269-32b4-44c6-ab60-1422b1bdd304,Gregory Pitts,2022-10-18,70.48,Namibia
+1c4aa448-1d6e-4ff0-b422-3dc54ec408c3,Beth Johnson,2022-12-09,326.43,British Virgin Islands
+242838ab-4362-4def-9435-7be48bbb6d70,Nathan James,2025-03-28,10.75,Bahamas
+c7e2ff82-7782-4984-bdf7-96b421db6a4c,Brittany Sparks,2020-10-06,364.32,Bolivia
+02524a99-11fc-4151-b2b8-a5118720970d,Bryan Sims,2025-01-02,181.04,Micronesia
+c8521f6b-725d-4f00-a876-6d3b09134d54,Renee Lopez,2023-11-22,307.1,Puerto Rico
+837a64cc-8e7e-496d-a06d-12235a3b07f2,Jerome Stafford,2023-12-29,378.6,Cape Verde
+990c1ae5-6948-4c2a-8031-c936fa897f17,Teresa Morgan,2024-02-22,137.17,Rwanda
+c5c6e1f7-265c-4247-b548-c81d36872fd7,Karen Palmer,2023-02-05,306.4,Belarus
+2b820472-1245-4e16-9a84-1109972c1646,Bradley Mcclure,2023-04-02,469.59,Vanuatu
+f2c17969-6227-4749-ae84-5faa5ac3cc70,Daniel Young,2021-08-21,267.65,Saint Barthelemy
+62e3ec9f-8080-404f-ba20-d5e0b6382d13,Tiffany Cervantes,2021-09-05,191.95,Gambia
+f3996073-9921-472a-90b6-c2566bdece68,James Mcbride,2022-09-10,185.97,Timor-Leste
+1bf92543-1681-4b2f-a842-1d0a07961ba9,David Harris,2022-12-07,73.35,Niger
+d58cbc78-3b31-45a3-a8eb-5ec51b804c24,William Roberts,2024-11-29,493.26,Guernsey
+900c68d7-b888-4583-b328-6454b22a9778,Nicole Lopez,2025-03-06,371.7,South Georgia and the South Sandwich Islands
+ceaa1440-0f8f-48b7-80c4-91388cad5e0f,Harold Burton,2025-05-16,62.45,Ukraine
+53b09c58-bce8-4db6-ac98-a3716889a649,Savannah Fuentes,2024-02-23,337.46,Norfolk Island
+365563b2-c44b-431a-9938-1b971351df95,Jennifer Schroeder,2020-12-22,10.86,Djibouti
+5804b7b8-1fde-45b1-b531-dcb5d668ec8a,Michael Hill,2020-08-17,259.58,Azerbaijan
+23e1dc2b-449e-4277-8e00-a24301aafc98,Julie Wilkins,2023-12-27,337.39,French Southern Territories
+44536479-2058-4f4a-a2c5-d3fea408b4ea,Eric Bryant II,2021-09-08,206.07,Guam
+038a1677-ec52-4559-abae-8438391a9289,Katherine Smith,2021-08-04,330.21,Panama
+c7a490f6-0106-4578-a718-60d20ad14221,Sarah Ayala,2023-07-20,34.78,Spain
+d52e6179-b2a5-4350-a5cf-d3b81429af2c,Elizabeth Williams,2021-09-04,392.6,Armenia
+b5873416-0253-487b-9fd4-251134fbbeaf,David Smith,2021-09-09,198.22,Venezuela
+a897a85f-a44c-4692-bf71-4eb64d90d7fb,Patrick Griffin,2024-02-25,449.31,Niger
+428ace4d-7190-4d4d-9d0a-dcc1385a4c81,John Russell,2025-05-10,240.63,Greece
+a7ec9f4e-fee4-4b6a-99fc-4936518378fc,Lisa Mclaughlin,2024-08-13,479.65,Samoa
+4bf75b32-96b1-4da7-96d1-a937bc223671,Patrick Howard,2024-05-25,355.0,Mongolia
+054656b6-1891-4769-b1a4-61844d513f10,Corey Mcbride,2023-07-22,188.01,French Southern Territories
+f471dbb1-0cf9-4aa3-823a-1762d1b5c946,Lynn Evans,2020-08-03,193.49,Grenada
+fcbe9dd5-4224-4c19-b85d-584ed8addbe3,Christopher Romero,2022-05-22,72.61,Tanzania
+cecd0ac0-010c-4711-8a55-100dc7c54d77,Charles Washington,2024-05-06,329.33,Bahamas
+d17bea89-a3e7-4779-991e-4fcd5a63448e,Thomas Winters,2025-05-13,103.05,Senegal
+4d1df1ed-9a8d-49ce-911b-97bad769eacc,Diane Ponce,2024-05-25,463.95,South Africa
+83ed1b5e-642b-4343-8287-da26ab73138a,Susan Coleman,2025-07-31,445.36,Guinea-Bissau
+c45082d3-13a3-4d76-bca2-9901e11ca4b9,Benjamin Lee,2023-05-09,23.45,Honduras
+ea63df3e-fda9-4ef0-91dc-15d1aed5a0f1,Taylor Lloyd,2023-01-16,76.55,United Arab Emirates
+81569666-98d7-4d49-9d7c-b2b82a225661,Matthew Russo,2021-06-18,203.21,Turkmenistan
+57c03dbb-c619-45c2-99b5-b9fa1b7a09c1,Richard Hudson,2021-10-21,124.18,Saint Barthelemy
+78dcef4f-90d8-4ac0-94f1-4e4080a818fd,Monica Kelly,2025-05-24,146.03,Mauritius
+b212dc2d-e263-4923-8e7e-43c5d3f3fc5e,George Barajas,2021-04-17,82.96,Oman
+15b5fe55-4f2e-439e-ae3f-7f15af8aefce,Richard Jackson,2020-08-07,359.08,Macao
+c29ebe14-ef3c-45ca-877e-2e86b9cea01f,Patricia Barrett,2021-05-17,425.5,Saint Kitts and Nevis
+afe7c1ec-3634-4dee-87c0-3ea28a5bec2c,Kenneth Garner,2024-10-14,111.26,Central African Republic
+a0664b2b-036d-415b-861c-f15c742cdadd,Ryan Hamilton,2020-03-21,408.73,Iran
+c9bea3a8-346f-4230-b472-bce9a7a40ce9,Louis Chang,2020-05-09,320.53,Fiji
+5df1b54d-ee3e-473b-ba09-5d1eb2cfc0bf,Sonya Watkins,2022-11-01,322.19,Dominican Republic
+6ad20135-ce87-401a-8009-cdb914dafa80,Heather Peck,2021-03-16,136.46,Jordan
+1b2231ce-b5ad-4818-970e-c13f7dace96b,Jill Caldwell,2025-04-23,191.43,Niger
+b92664c0-a5bb-4909-8551-e74adb5106dc,Linda Smith,2023-10-22,249.32,Bosnia and Herzegovina
+fe8567a7-7e91-43e6-8d99-905de8be0ad4,Stephanie Tate,2023-10-19,248.19,Kuwait
+24cdd901-b774-43c4-bda0-f32432d4f178,Sandra Smith,2021-11-17,126.51,Wallis and Futuna
+7b186d07-7faa-4476-a048-503d730c6a25,Terri Obrien,2021-08-13,426.9,Cameroon
+6f280c78-d79a-4b33-96cf-2f791669e5ce,Shannon Alexander,2020-10-13,451.85,Mali
+c50c5f8c-465a-41e8-b6b8-8b93ef509167,Mallory Hale,2023-02-20,478.49,Guyana
+5032389e-bb72-4c3b-be11-9ce45f8d3032,Travis Hanson,2023-05-30,222.18,Honduras
+2b608b4e-24ad-46a8-a509-c98528746fc0,Michael Lewis,2025-02-26,294.45,Faroe Islands
+5c15e217-a332-4d1d-9384-6506755337c9,Kimberly Jackson,2022-06-27,364.9,Philippines
+c30b0e36-7ddd-44fb-87a6-278a18f7c483,Donald Moore,2021-11-04,382.51,France
+4f618b05-c8f0-4aaa-8bf3-c2a89ea6f29c,Christine Fox,2024-04-05,48.64,Saint Barthelemy
+d6b829bd-f678-411d-91a7-ab1f7f8d621d,Laura Rice,2023-12-08,188.06,Israel
+ae6203f8-554e-4ac7-95fd-fddcc8919318,Kimberly Morales,2025-08-09,166.94,Saudi Arabia
+0b096bc3-6920-45a5-810d-4dd6d9464142,Molly Malone,2023-07-05,411.15,Denmark
+79429689-a00f-4266-be7f-d51340ad92a0,Katie Nixon,2024-12-08,34.79,Netherlands Antilles
+4cb3f319-0488-4b4f-9796-4743571ad891,Alexander Johnson,2025-06-22,305.12,Angola
+0d6df66c-972a-4a02-b0ee-37e4d70f0fcd,Kelly Vaughn,2020-01-23,471.78,Heard Island and McDonald Islands
+67665a1d-3265-49b6-8ea4-ad2a60937777,Brent Roberts,2022-06-18,485.72,Cocos (Keeling) Islands
+06bf8783-d33a-4e6e-b0b7-ed5559c50f10,Jonathon Stevens,2024-03-20,235.76,Philippines
+ae0a8180-d808-4a69-a947-9e84c1f70940,Alexandria Collins,2021-08-04,193.4,Belgium
+af2356ad-9dba-4414-a1e0-935bf175e205,Erica Jones DDS,2022-10-26,399.55,Uzbekistan
+9dcea845-74bb-40b0-a107-d6e6cab01f6d,Erica Reid,2023-04-02,176.43,Ethiopia
+ddc0adb3-7ae0-49ad-87ff-11a1c0813734,Edward Bush,2023-07-28,456.33,Israel
+286c9392-73b9-4cd1-82c9-625fe0fc7ed9,Gerald Baldwin,2025-04-14,40.69,Azerbaijan
+6033ef5a-ca9d-40f9-912b-57fc891d8bab,Jennifer Clark,2025-05-28,297.88,Barbados
+2514c089-ab23-4baa-a103-dd95413cf854,Mrs. Kristin Walls DVM,2024-09-27,262.85,Australia
+f3032afb-7bef-422e-8cf1-e96a07c42f22,Robert Morales,2020-02-06,329.82,Peru
+78ec59aa-8552-48b4-acf3-85869e5738d5,Misty Wilson,2024-04-01,267.57,Zambia
+1d250e20-0c49-419e-88ca-d7386a31a6d0,Diane Wall,2022-06-24,110.66,Dominican Republic
+2e1ee32a-6a5e-4ab0-bede-82eb14f61be2,Jessica Carter,2024-08-07,485.26,Palestinian Territory
+b568d153-af21-44b3-9695-6f3a3e5c6e71,Ann Ellis,2021-10-06,412.71,Montserrat
+e2c259d2-e154-4386-916d-758e3667e9b5,Dylan Ross,2021-04-10,29.89,Canada
+76680995-2ed8-467a-bdd9-38ea3e322d60,Joanna Martin,2020-06-15,254.42,Norfolk Island
+c268d14a-4bb8-43b0-869e-c04516a39824,Amanda Tyler,2021-09-13,251.52,Bulgaria
+42236189-128f-4e91-b038-cd4bf74ea39a,Monica Hill,2024-01-10,345.53,Ireland
+616510a0-355a-4c64-bf75-e16438eddbc7,Barbara White,2023-08-26,53.62,Barbados
+36ad0e35-4c69-4836-b0cf-7488622b39a7,Michael Carter,2020-06-21,491.4,Palau
+ce7a113f-3d68-4a74-9d5d-5cbbaef130d4,Keith Miles,2024-08-10,430.9,Italy
+ed89ff1b-7109-4f85-81db-cdc35b9f6305,Jeffrey Smith,2020-09-12,465.76,Philippines
+6d5dabd6-5dfe-4e69-b444-1401d7e620b2,Amy Shaw,2023-10-06,208.85,Guernsey
+40571f81-e59a-401f-81db-782311066d0f,Jesus Rodriguez,2021-01-14,419.35,Saint Helena
+bbcafb16-bc2c-4e88-9d65-96a29c7c1de8,Vincent Nelson,2025-05-15,91.05,Angola
+cef6680a-ac76-45cf-8343-a7307d7bfa13,Jerome Davis,2020-08-22,197.21,Panama
+76dd2b5f-de9a-47d6-953d-db7e07fbb889,John Lester,2024-10-15,374.29,Botswana
+4d744950-e7c8-43ed-a35a-35922c49644e,Rebecca Fitzpatrick,2025-04-26,346.26,Gabon
+1538207a-1966-4272-93e4-ff3b6742db5e,Jasmine Smith,2024-05-23,197.13,Niger
+a635274c-3da1-4a32-9584-ec305d785c4c,Mark Turner,2020-02-06,309.26,Switzerland
+dcea1d3a-e067-4204-82a1-9ead50cc54b0,Kiara Berry,2022-07-26,134.57,Thailand
+d6b7e9c9-ab7b-47a7-92a3-6266055cb051,Jose Lee,2021-12-05,303.13,Sierra Leone
+edf167aa-811d-4461-a60c-9f7a22c7f78c,Christopher Weber,2025-08-28,469.32,Northern Mariana Islands
+e9788061-ac35-49ad-b67a-5e64dd1bbe63,Rebecca Brooks,2023-11-14,212.4,United Kingdom
+b5c67582-6a62-450c-a201-d40d5ddb47f8,Kristi Holden,2022-03-26,232.09,Pitcairn Islands
+025a5705-7eb1-48cd-9803-d5d46bb713aa,Walter Newton,2021-05-29,138.99,Costa Rica
+93baf787-e0cf-4e3a-9443-5c2de889340b,Carla Nelson,2020-11-23,41.23,Iraq
+464dbd2f-3240-41dd-b5f6-7009c26a7baa,Tamara Hester,2021-07-02,290.78,French Polynesia
+79667137-4600-4ac4-a178-50ffd70a6aa9,Stephanie Castillo,2023-09-27,58.48,Martinique
+4b28fee4-9a6d-4f82-8d40-02098a0d5bb8,Mary Garcia,2020-05-07,248.46,Libyan Arab Jamahiriya
+474aad00-e8ed-467a-838b-536703efa551,Brandon Jackson,2020-06-28,157.78,Croatia
+4a71ded5-1f4c-49b3-a078-45df9297c699,Justin Wilcox,2021-01-04,436.7,Iceland
+5bae4bcb-a991-471c-8f8e-e600c37ee010,Blake Shaffer,2023-01-28,454.81,South Africa
+882dac65-6c4b-4368-b0ee-de8d883f2b1c,Adam Yates,2020-01-22,317.96,Cuba
+ed00fbb2-022d-467b-bf62-d1d6016172b7,Bryce Burgess,2023-12-30,139.04,Equatorial Guinea
+f75b3222-7ae1-40c5-90fb-e91d70fd3c82,Kimberly Aguilar DDS,2024-05-20,63.25,Mayotte
+8289afbb-e61c-401d-9a02-45341be54798,Frank Thompson,2025-01-28,390.46,Oman
+93bcb868-bc0e-42e6-99bf-01847bf070f2,Jennifer Blevins MD,2021-12-31,417.84,Cape Verde
+b0bc2fb1-c7bb-4454-b394-2c55e0fb1fc0,Karen Nicholson,2021-12-16,93.63,United States Virgin Islands
+487ad212-677e-4481-a45b-b69224faf106,Shannon Fritz,2021-01-07,110.95,Benin
+05534793-240e-483e-9230-6f31a345e277,Terri Diaz,2024-04-25,72.56,Portugal
+c8e46d5d-b356-451b-acc7-67044334ae96,Francisco King,2023-12-18,149.41,India
+da4603cf-94ac-49df-baeb-2e260f284b67,Derek Keller,2024-09-30,15.38,Iran
+bd544c9b-19b5-4489-9ea7-d45f6e1a89fe,Joseph Edwards,2023-11-25,311.61,Mauritius
+c06bf098-09b2-48db-bc5a-202be5c1c457,Holly Clark,2025-03-12,158.24,Namibia
+d8881e4e-dad8-4e46-a7cd-abbd02379143,Cynthia Williamson,2022-02-16,121.1,Nicaragua
+e36e300d-eceb-48ec-8c65-f8e1bd232b36,Tiffany Phillips,2020-08-27,68.19,Algeria
+cf63c481-ea9a-4993-b2b3-d7f30ac60f87,Nicole Bishop,2020-07-14,54.52,Cote d'Ivoire
+af90a6af-31a3-4513-8999-9e3e8b3839a8,Julia Stewart,2025-06-12,384.15,Northern Mariana Islands
+b03da6e2-7459-457c-b16a-610309ffb964,Timothy Nguyen,2023-10-07,368.7,Palestinian Territory
+93d14f32-6802-4d3f-99b7-d06e2798719d,John Russo,2023-07-19,492.62,Belarus
+0aba5980-a5fe-4a23-b19b-1bc7e1a9d75b,Emily Gomez,2020-05-29,186.47,Brunei Darussalam
+b79e804c-5c56-4ba8-b6b3-952302b915f3,Jerome Marquez,2022-10-24,493.25,Marshall Islands
+159328cd-4554-480d-8fed-1217ae71b4b7,Brandon Roy,2024-05-28,331.26,Colombia
+5e0c42d1-a5de-4c55-80a2-c36d5387de39,Matthew Wong,2023-01-31,39.98,Niger
+67b5ed85-078b-4e03-84c1-91ebeaff0f34,Melvin Sutton,2023-03-17,456.08,Somalia
+617a8e6b-4e45-494f-b760-b08f28834045,Alexa Hardin,2025-06-16,413.18,Hong Kong
+e7bf0b91-dadb-49e0-94d6-d89eb892504f,Hector Turner Jr.,2020-12-02,429.22,Lesotho
+613e59a0-b67b-4c18-9397-25614206f1e2,Amber Lee,2025-07-18,162.38,Hungary
+c489ffe0-2cf5-4ea9-adff-63f2642bf951,Ronald Bishop,2020-12-31,409.56,India
+c80dda0a-af3c-49c4-bf24-9cb0e8ae598c,Olivia Vasquez,2024-09-02,264.78,United States Virgin Islands
+c56d992f-794b-496a-bcd9-1a7d4b831f5e,William Cain,2021-11-05,242.7,Georgia
+a5cc090b-96e5-4d4b-bc39-bfac80de1510,Dana Smith,2021-09-20,250.35,Lao People's Democratic Republic
+a13324fe-5afc-4b1f-ae93-27062e8adee5,Darren Chung,2024-02-01,87.78,Philippines
+44209982-86c0-4885-9536-43e77c9abfb1,Kimberly Escobar,2023-09-14,486.43,Portugal
+78a7aafc-2ae6-4406-93b4-f8fb64ae89fd,John Ali,2023-12-11,317.29,Vanuatu
+8c028bbd-6d57-48cc-9590-d9c090ab99af,John Wolfe,2025-02-17,396.52,Afghanistan
+c144ec2f-ff1b-423d-8638-be81c147e498,Thomas Wilcox,2023-10-25,85.3,Rwanda
+93ff4843-2158-4060-b1ba-42693625ecdb,Shawn Fowler,2020-03-06,86.0,French Guiana
+677015f2-aef7-4a04-9572-3398593c25d6,Linda Wood,2021-12-25,203.41,Bangladesh
+86bc3a65-2897-4dd7-ae3a-0f080c2ecc5d,Amanda Hawkins,2023-01-09,306.93,Solomon Islands
+6ebcfba5-dd15-4482-b282-22714ef3b4ee,Lisa Barrett,2025-01-04,416.71,Sweden
+e9ea08a2-4bf7-4098-93f1-7642b8e4801a,Lisa Haney,2024-04-23,247.39,Poland
+3b825247-985e-4fd3-85d6-ab0f34f94a26,Paul Gibson,2024-03-20,361.95,South Africa
+1d1a9660-c44d-4a7e-a5b2-629be2a1602b,Courtney Lee,2024-07-23,179.33,Grenada
+a237e151-67e0-476d-ad3d-2557e585de56,Heather Levine,2022-07-11,478.42,Grenada
+8113d888-ee05-4378-8201-12804c330d4f,Bob Robertson,2023-08-01,186.96,Malawi
+17152e80-9804-42b0-b2c7-7075a0e5da03,Karla Lawrence,2021-11-04,180.07,Reunion
+18f6bcb6-9f30-4726-b897-dc967eb6c485,John Nguyen,2022-08-02,138.97,Grenada
+951296e3-7cdd-4f68-a7f8-64f2f0977017,Jeffrey Black,2020-08-20,92.68,Micronesia
+19e514d5-825a-41fb-83fd-f228295809e9,Stacy Davis,2022-09-10,275.19,Romania
+549dfaf3-b4df-4797-883e-1302a494a7d1,Randall Shaw,2021-08-22,11.84,Marshall Islands
+4c749c80-f62a-47e8-a002-40bc57585383,Matthew Willis DDS,2025-06-01,341.0,Korea
+af66bd38-076a-4980-a50c-2db1c3b7294d,Tom Hendrix,2023-05-09,390.04,Solomon Islands
+e7a9ea27-2787-4a7c-8e1a-afc848d1cf9a,Tyler Harrison,2023-05-08,44.24,San Marino
+38906c1b-f6c8-4cd9-ad1c-f29fcbbada44,Kristy Cunningham,2024-04-01,470.03,Iceland
+4728a0d9-c7e3-4996-a08b-9e4b5ded72c1,Alyssa Griffin,2020-05-05,127.79,Fiji
+e96e004b-057e-4e36-8f6d-fdf8d5f2839e,Kara Meza,2022-01-09,262.32,Reunion
+1aeeab3a-dba9-4bd7-8ee1-52e15fc6a513,Alexander Beasley,2022-01-28,203.22,Swaziland
+aa38b79e-c38c-4f5b-bc3c-a871944814bd,Todd Tran,2020-07-03,155.24,Haiti
+a2857ca7-3a1d-4172-addb-b89b635f1cd9,Ryan Marshall,2020-05-21,352.1,Nepal
+f8fbbc78-f277-453f-836c-bc376cef9bb7,Caitlin Tran,2024-07-31,226.1,Saint Pierre and Miquelon
+bcd07a81-11ea-4bdb-bea4-2e731b06d77f,Ashley Walker,2021-09-28,292.52,Chile
+680a2eb5-ed98-45c1-af4d-a9e6b8f330d6,Shawn Callahan,2020-07-09,323.94,Seychelles
+239829a6-564a-4032-9b26-35a4f4fea223,Lindsey Fisher,2024-03-17,132.57,Palau
+49d53ddb-a5f2-44b8-a4ba-fd66c2ac2fb7,Mark Morris,2020-02-21,388.22,Croatia
+28d60315-5c72-4f30-ba80-07d5f8bc7b67,Kimberly Rivers,2020-05-06,31.85,Kazakhstan
+f0ee3397-4765-43c7-b6eb-edccef37b571,Joel Gibson,2020-10-27,255.88,Ethiopia
+b2c97ca2-b1e9-4b97-a382-aa1a767dabf9,Robert Martin,2024-06-15,205.08,New Caledonia
+99317447-00cf-4d5c-b451-a60a9b16b77e,Daniel Parker,2025-07-13,71.64,Estonia
+1be554b9-8eb4-4150-8f0d-6c03ca774719,Tiffany Smith,2023-10-31,34.24,Saint Lucia
+754ba949-5583-4a9f-99ac-1bfa8fa294e9,Dawn Mcintyre,2022-07-31,74.25,Singapore
+1b97a109-820a-48e0-bfb7-43cf3a33edb5,Michael Thompson,2023-12-14,61.8,Timor-Leste
+efd5de94-6cc5-40a9-9516-545f8df9357b,Cheryl Hanson,2020-05-27,116.64,Rwanda
+b7ddede2-01c8-4e56-8060-d718623d345b,Karen Reed,2021-10-10,469.49,Sierra Leone
+9914343e-f093-44f8-aa07-68bf72f80c98,Ann Burns MD,2020-08-28,260.36,British Indian Ocean Territory (Chagos Archipelago)
+75567d3b-ad22-420a-859e-a6ab13228429,Christopher Coleman,2020-08-27,160.48,Azerbaijan
+db1de034-32ac-4eed-8769-311d402a9785,Jennifer Thompson,2025-04-04,450.65,Fiji
+9e5d836b-a15c-4f0f-a5c3-06ac90a5b372,Lauren Brown,2024-11-13,285.06,Ukraine
+3f4f9bd3-fc0f-4f95-a47d-81d20b5be5a2,Rebecca Campbell,2024-12-28,461.37,Sierra Leone
+082bc03d-d2c6-4d58-a5b8-57aa57cb0a1c,Bridget Mccoy,2023-08-29,163.66,United Arab Emirates
+3564043c-9ddb-4694-ba30-49b80e0f0e29,Tammy Cooper,2023-09-20,386.91,Peru
+b7a6c88b-3faf-438e-a310-b5355370827f,Selena Ellis,2020-04-18,476.55,Tonga
+5124b034-dec9-4cf7-8349-c31391c7ec8c,Angela Cantrell,2022-04-29,397.6,Indonesia
+b8daf1aa-5865-4748-8ef1-5812af52e2d9,Leah Pace,2022-01-25,369.57,Zimbabwe
+e7312149-eec8-40a5-ad73-7dcd91104ee7,Jennifer Tate,2022-02-19,26.67,Holy See (Vatican City State)
+1210a843-d83f-4ad8-ad80-dd1abd1e8c8b,Brandon Fernandez,2024-09-19,282.75,Tonga
+1fcc9344-b527-45c8-b839-3ed70221eb4b,Melissa Woods,2020-04-18,85.18,Denmark
+142707a5-114a-4a37-bf7d-cefabdd1d9bc,Bailey Mejia,2022-06-10,405.39,Dominica
+c1cc604e-cd5d-4000-90f4-7440dbe9e82c,Jennifer Young,2020-10-26,355.32,Lithuania
+64a71630-6668-4ed7-a4fa-d15d412cc8ff,Anthony Nguyen,2021-08-19,76.69,Spain
+403c33b1-4faf-431d-83a2-d2740b48357a,Timothy Smith,2023-10-17,431.31,Macao
+e85f53ce-18d0-4abf-b9cc-31598f84891d,Jessica Collins,2021-07-03,129.68,Tunisia
+4311ee3c-3dbc-45c6-8f56-1cf39784d97c,Brittany Valencia,2021-07-31,480.3,Lebanon
+9ffc340c-6de5-479d-a6f6-6845c58a484b,Gavin White,2024-10-25,43.97,Syrian Arab Republic
+478bad34-f26f-482c-a96d-5759de30fb3b,Austin Collier,2020-09-26,236.48,Sudan
+1f5c8a18-c041-4979-bffd-71d722449cf1,Jennifer Turner,2021-07-09,39.6,United States Minor Outlying Islands
+657c1c2d-81a1-4047-9638-01ef692daa9c,Lisa Butler,2025-04-17,395.02,Finland
+b093ac3e-4f85-4d86-ad87-69a20ae76496,Kevin Peters,2021-09-19,488.75,Guam
+7ed0e84d-e220-4dc1-a347-8d9350461445,Shannon Ramirez,2021-12-01,252.1,Kenya
+9c24a39b-0aa2-45f5-9518-8dfb77fd4d15,Amy Higgins,2020-02-13,27.81,Bosnia and Herzegovina
+c779808e-82b1-4669-8364-c15776d65777,Diana Martinez,2021-01-19,463.72,Cocos (Keeling) Islands
+3f12381c-a8b6-45c1-9ae0-385a87be7df3,Benjamin Wise,2025-05-29,237.64,Niue
+251ef0c8-60c4-46c2-950e-4b3b06a2bd2f,Amy Cobb,2025-05-04,88.77,Singapore
+fe8878fb-24cd-444e-8d1c-0a5f6151e0b8,Jennifer Norris,2022-04-19,391.69,Mayotte
+6e3ccd08-5b0b-4d28-a1f2-e7faa23710f6,Louis Vasquez,2021-09-11,265.14,Bulgaria
+4088f094-2f1a-4a52-8d83-22b77444987a,Dustin Dillon,2020-09-26,256.18,Tajikistan
+e6787e36-44e7-4e42-b9df-5a8ce3823d58,Joseph Dickson,2021-03-15,306.87,Germany
+60e7526c-2704-4444-84c2-11fc18ad2e78,Patricia Lee,2022-07-07,100.1,Mauritius
+3709a3fc-c734-4d96-b59f-d84d03938dee,Gloria Hardy,2023-05-15,198.19,Zimbabwe
+4721c299-b697-4196-9e39-32c637b9f0e0,Emily Keller,2024-05-06,85.07,Suriname
+2a5ba79c-af65-481d-a26b-2d779a02f8d2,David Miller,2025-07-01,409.82,Brunei Darussalam
+3c00b534-fdde-4644-bd23-c05ced717f4b,Joshua Weaver,2022-08-30,11.47,Togo
+4b66c4b8-7006-4bbf-9ccb-03ea964077ed,Brittany Johnson,2022-12-05,131.46,Oman
+30da79ca-1fc8-44ac-bdca-7f476f1c4089,Rebecca Henderson,2021-12-05,267.22,Senegal
+477b5b48-eae1-46a8-babb-811148d25d32,William Moore,2021-10-23,245.79,Lao People's Democratic Republic
+7cbc379e-2a15-4688-ab0c-cd2800e0f1fd,Lisa Kane MD,2024-04-27,303.39,Brazil
+e1b06fc1-9924-4df0-8a47-d192d9cbdf8b,Wanda Woods,2022-05-13,78.17,Iraq
+fbb09ccf-f396-4fce-ad62-55e559a2e843,Kristin Robles,2025-03-20,196.86,Uzbekistan
+5c45e02e-6c31-424c-9c2f-d12fbd8ab791,Drew Hill,2020-10-28,85.23,Antarctica (the territory South of 60 deg S)
+c306db7b-c164-41a6-86f5-c4b80b420423,Valerie Marks,2020-08-02,214.89,Guam
+404ce487-6d0e-4735-b29a-813bbd12ad5a,Matthew Holloway,2023-06-15,190.47,Gambia
+2a87a239-7475-4f37-8629-f97dd59ee60e,Stefanie Hayes,2021-07-10,300.14,Lebanon
+8a5a6c31-74cc-4fa1-ab49-ee352f45ded3,Mario Douglas,2024-07-30,418.52,Russian Federation
+475d57f4-74ed-4abf-9dbd-9ae94a067e27,Michael Shaw,2023-04-11,70.4,Japan
+2c7386b6-df21-4fe5-a400-d20bbb555846,Laura Phelps,2023-07-30,299.36,Solomon Islands
+bf175ba0-9735-4458-b22b-41acb26dff7d,Brandon Mason,2023-11-30,354.21,Western Sahara
+564cee63-6a3b-4c83-b53d-ae5c9e145fa6,Christopher Cook,2024-07-22,116.72,Antarctica (the territory South of 60 deg S)
+a9553167-c7a4-4842-8fa9-1328c609b127,Matthew Aguilar,2023-05-30,488.75,Azerbaijan
+9fcdfe25-c37c-468e-a84a-aece015d72f9,Monica Boyer,2020-11-15,410.37,Falkland Islands (Malvinas)
+e60ec078-6878-46bd-b769-1dbe19d8db91,Justin Kelley,2020-07-25,306.94,Luxembourg
+77805e46-fbc1-4454-9536-81228e6d681f,John Morris,2022-07-29,342.51,Ecuador
+b9d61339-57e2-4c97-8cf2-a160355660d8,Monica Ellis,2024-06-13,218.34,Guyana

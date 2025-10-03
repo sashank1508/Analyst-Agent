@@ -1,0 +1,65 @@
+File: synthetic_users.csv
+Processing Time: 2025-08-30T10:11:13.538551
+--------------------------------------------------
+Shape: (1000, 5) (rows: 1000, columns: 5)
+Total Elements: 5000
+Dimensions: 2
+Memory Usage: 0.34 MB
+
+COLUMNS:
+  1. user_id
+  2. name
+  3. signup_date
+  4. purchase_amount
+  5. country
+
+DATA TYPES:
+  user_id: object (nulls: 0/1000, 0.0%)
+  name: object (nulls: 0/1000, 0.0%)
+  signup_date: object (nulls: 0/1000, 0.0%)
+  purchase_amount: object (nulls: 0/1000, 0.0%)
+  country: object (nulls: 0/1000, 0.0%)
+
+INDEX:
+  Type: RangeIndex
+  Range: 0 to 999
+
+CATEGORICAL COLUMNS SUMMARY:
+  user_id:
+    Unique values: 1000
+    Most common: 004a1da5-4696-485a-b828-10920ccfee38
+  name:
+    Unique values: 994
+    Most common: David Thomas
+  signup_date:
+    Unique values: 799
+    Most common: 2020-05-02
+  purchase_amount:
+    Unique values: 993
+    Most common: 162.38
+  country:
+    Unique values: 239
+    Most common: Guam
+
+DATA QUALITY:
+  Total null values: 0
+  Duplicate rows: 0
+
+FIRST 5 ROWS:
+                                user_id           name signup_date purchase_amount                 country
+0  333d259e-6cc8-40d2-90e5-2586301d9254   Ebony Wilson  2024-08-31           235.4                  Malawi
+1  9150b245-410b-43e8-810d-1e05ae95392e  Leslie Garcia  2020-11-28          401.29               Lithuania
+2  05ab1fd1-d70c-4c3c-bea9-6ea902f7e996  Calvin Morgan  2022-09-19          347.94                Paraguay
+3  520a08fd-fb58-4d7e-aa22-692371224880    Kyle Turner  2022-05-01           24.34  Bosnia and Herzegovina
+4  e31faa8f-a808-4aed-8a65-4bd85d418a7b    Emily Myers  2022-04-17           351.4                   Nepal
+
+LAST 5 ROWS:
+                                  user_id             name signup_date purchase_amount                      country
+995  a9553167-c7a4-4842-8fa9-1328c609b127  Matthew Aguilar  2023-05-30          488.75                   Azerbaijan
+996  9fcdfe25-c37c-468e-a84a-aece015d72f9     Monica Boyer  2020-11-15          410.37  Falkland Islands (Malvinas)
+997  e60ec078-6878-46bd-b769-1dbe19d8db91    Justin Kelley  2020-07-25          306.94                   Luxembourg
+998  77805e46-fbc1-4454-9536-81228e6d681f      John Morris  2022-07-29          342.51                      Ecuador
+999  b9d61339-57e2-4c97-8cf2-a160355660d8     Monica Ellis  2024-06-13          218.34                       Guyana
+
+ADDITIONAL INFO:
+  File size: 0.08 MB
